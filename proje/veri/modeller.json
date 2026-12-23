@@ -1,0 +1,1929 @@
+{
+ "agac_ciplak_1": {
+  "yol": "res://modeller/hazir/agac_ciplak_1/agac_ciplak_1.glb",
+  "boyut_m": [
+   4.4,
+   6.82,
+   3.46
+  ],
+  "ucgen": 20692,
+  "aciklama_tr": "Yapraksız karlı ağaç",
+  "dugumler": [
+   "agac_ciplak_1"
+  ],
+  "mb": 0.83,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "agac_ciplak_1_lod1": {
+  "yol": "res://modeller/hazir/agac_ciplak_1/agac_ciplak_1_lod1.glb",
+  "boyut_m": [
+   5.14,
+   6.7,
+   3.06
+  ],
+  "ucgen": 4360,
+  "aciklama_tr": "Yapraksız karlı ağaç (uzak LOD)",
+  "dugumler": [
+   "agac_ciplak_1_lod1"
+  ],
+  "mb": 0.18,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "agac_ciplak_2": {
+  "yol": "res://modeller/hazir/agac_ciplak_2/agac_ciplak_2.glb",
+  "boyut_m": [
+   3.24,
+   5.23,
+   3.42
+  ],
+  "ucgen": 20832,
+  "aciklama_tr": "Yapraksız karlı genç ağaç",
+  "dugumler": [
+   "agac_ciplak_2"
+  ],
+  "mb": 0.83,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "agac_ciplak_2_lod1": {
+  "yol": "res://modeller/hazir/agac_ciplak_2/agac_ciplak_2_lod1.glb",
+  "boyut_m": [
+   2.34,
+   4.94,
+   3.15
+  ],
+  "ucgen": 4465,
+  "aciklama_tr": "Yapraksız karlı genç ağaç (uzak LOD)",
+  "dugumler": [
+   "agac_ciplak_2_lod1"
+  ],
+  "mb": 0.18,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "agac_ciplak_3": {
+  "yol": "res://modeller/hazir/agac_ciplak_3/agac_ciplak_3.glb",
+  "boyut_m": [
+   4.82,
+   8.58,
+   4.56
+  ],
+  "ucgen": 20867,
+  "aciklama_tr": "Yaşlı yapraksız karlı ağaç",
+  "dugumler": [
+   "agac_ciplak_3"
+  ],
+  "mb": 0.84,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "agac_ciplak_3_lod1": {
+  "yol": "res://modeller/hazir/agac_ciplak_3/agac_ciplak_3_lod1.glb",
+  "boyut_m": [
+   4.05,
+   8.13,
+   4.67
+  ],
+  "ucgen": 4465,
+  "aciklama_tr": "Yaşlı yapraksız karlı ağaç (uzak LOD)",
+  "dugumler": [
+   "agac_ciplak_3_lod1"
+  ],
+  "mb": 0.18,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "ampul": {
+  "yol": "res://modeller/hazir/ampul/ampul.glb",
+  "boyut_m": [
+   0.06,
+   0.1,
+   0.06
+  ],
+  "ucgen": 2000,
+  "dugumler": [
+   "ampul"
+  ],
+  "mb": 0.99,
+  "aciklama_tr": "Çıplak ampul",
+  "kaynak": "polyhaven.com/a/lightbulb_01"
+ },
+ "ayna": {
+  "yol": "res://modeller/hazir/ayna/ayna.glb",
+  "boyut_m": [
+   0.486,
+   0.744,
+   0.026
+  ],
+  "ucgen": 4999,
+  "dugumler": [
+   "ayna"
+  ],
+  "mb": 0.48,
+  "aciklama_tr": "Oymalı eski ayna",
+  "kaynak": "polyhaven.com/a/ornate_mirror_01"
+ },
+ "balta": {
+  "yol": "res://modeller/hazir/balta/balta.glb",
+  "boyut_m": [
+   0.051,
+   0.704,
+   0.226
+  ],
+  "ucgen": 2218,
+  "dugumler": [
+   "balta"
+  ],
+  "mb": 2.16,
+  "aciklama_tr": "Odun baltası",
+  "kaynak": "polyhaven.com/a/wooden_axe_02"
+ },
+ "bank_kirmizi": {
+  "yol": "res://modeller/hazir/bank_kirmizi/bank_kirmizi.glb",
+  "boyut_m": [
+   1.165,
+   0.889,
+   0.497
+  ],
+  "ucgen": 630,
+  "dugumler": [
+   "bank_kirmizi"
+  ],
+  "mb": 2.22,
+  "aciklama_tr": "Arkalıklı kırmızı ahşap sıra",
+  "kaynak": "polyhaven.com/a/painted_wooden_bench"
+ },
+ "bavul": {
+  "yol": "res://modeller/hazir/bavul/bavul.glb",
+  "boyut_m": [
+   0.694,
+   0.568,
+   0.239
+  ],
+  "ucgen": 4995,
+  "dugumler": [
+   "vintage_suitcase_02_bottom",
+   "vintage_suitcase_02_clasp",
+   "vintage_suitcase_02_handle",
+   "vintage_suitcase_02_top"
+  ],
+  "mb": 2.11,
+  "aciklama_tr": "Eski bavul",
+  "kaynak": "polyhaven.com/a/vintage_suitcase"
+ },
+ "benzin_bidonu": {
+  "yol": "res://modeller/hazir/benzin_bidonu/benzin_bidonu.glb",
+  "boyut_m": [
+   0.35,
+   0.455,
+   0.172
+  ],
+  "ucgen": 3999,
+  "dugumler": [
+   "benzin_bidonu"
+  ],
+  "mb": 2.69,
+  "aciklama_tr": "Metal benzin bidonu",
+  "kaynak": "polyhaven.com/a/metal_jerrycan"
+ },
+ "cali_karli_1": {
+  "yol": "res://modeller/hazir/cali_karli_1/cali_karli_1.glb",
+  "boyut_m": [
+   1.21,
+   1.29,
+   1.47
+  ],
+  "ucgen": 4508,
+  "aciklama_tr": "Karlı kuru çalı",
+  "dugumler": [
+   "cali_karli_1"
+  ],
+  "mb": 0.18,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cali_karli_1_lod1": {
+  "yol": "res://modeller/hazir/cali_karli_1/cali_karli_1_lod1.glb",
+  "boyut_m": [
+   1.16,
+   1.15,
+   1.07
+  ],
+  "ucgen": 973,
+  "aciklama_tr": "Karlı kuru çalı (uzak LOD)",
+  "dugumler": [
+   "cali_karli_1_lod1"
+  ],
+  "mb": 0.04,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cali_karli_2": {
+  "yol": "res://modeller/hazir/cali_karli_2/cali_karli_2.glb",
+  "boyut_m": [
+   1.0,
+   0.9,
+   1.17
+  ],
+  "ucgen": 4648,
+  "aciklama_tr": "Karlı alçak çalı",
+  "dugumler": [
+   "cali_karli_2"
+  ],
+  "mb": 0.19,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cali_karli_2_lod1": {
+  "yol": "res://modeller/hazir/cali_karli_2/cali_karli_2_lod1.glb",
+  "boyut_m": [
+   0.68,
+   0.72,
+   0.84
+  ],
+  "ucgen": 952,
+  "aciklama_tr": "Karlı alçak çalı (uzak LOD)",
+  "dugumler": [
+   "cali_karli_2_lod1"
+  ],
+  "mb": 0.04,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_1": {
+  "yol": "res://modeller/hazir/cam_karli_1/cam_karli_1.glb",
+  "boyut_m": [
+   5.32,
+   11.25,
+   5.28
+  ],
+  "ucgen": 8308,
+  "aciklama_tr": "Uzun karlı köknar",
+  "dugumler": [
+   "cam_karli_1"
+  ],
+  "mb": 0.31,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_1_lod1": {
+  "yol": "res://modeller/hazir/cam_karli_1/cam_karli_1_lod1.glb",
+  "boyut_m": [
+   5.31,
+   11.23,
+   5.39
+  ],
+  "ucgen": 696,
+  "aciklama_tr": "Uzun karlı köknar (uzak LOD)",
+  "dugumler": [
+   "cam_karli_1_lod1"
+  ],
+  "mb": 0.04,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_2": {
+  "yol": "res://modeller/hazir/cam_karli_2/cam_karli_2.glb",
+  "boyut_m": [
+   3.74,
+   8.71,
+   3.67
+  ],
+  "ucgen": 7800,
+  "aciklama_tr": "Dar, sivri karlı ladin",
+  "dugumler": [
+   "cam_karli_2"
+  ],
+  "mb": 0.29,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_2_lod1": {
+  "yol": "res://modeller/hazir/cam_karli_2/cam_karli_2_lod1.glb",
+  "boyut_m": [
+   3.64,
+   8.7,
+   3.84
+  ],
+  "ucgen": 720,
+  "aciklama_tr": "Dar, sivri karlı ladin (uzak LOD)",
+  "dugumler": [
+   "cam_karli_2_lod1"
+  ],
+  "mb": 0.04,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_3": {
+  "yol": "res://modeller/hazir/cam_karli_3/cam_karli_3.glb",
+  "boyut_m": [
+   4.49,
+   6.68,
+   4.8
+  ],
+  "ucgen": 5652,
+  "aciklama_tr": "Geniş etekli karlı çam",
+  "dugumler": [
+   "cam_karli_3"
+  ],
+  "mb": 0.21,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_3_lod1": {
+  "yol": "res://modeller/hazir/cam_karli_3/cam_karli_3_lod1.glb",
+  "boyut_m": [
+   4.85,
+   6.67,
+   5.13
+  ],
+  "ucgen": 548,
+  "aciklama_tr": "Geniş etekli karlı çam (uzak LOD)",
+  "dugumler": [
+   "cam_karli_3_lod1"
+  ],
+  "mb": 0.03,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_4": {
+  "yol": "res://modeller/hazir/cam_karli_4/cam_karli_4.glb",
+  "boyut_m": [
+   2.84,
+   3.74,
+   2.86
+  ],
+  "ucgen": 3688,
+  "aciklama_tr": "Genç karlı köknar",
+  "dugumler": [
+   "cam_karli_4"
+  ],
+  "mb": 0.14,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_4_lod1": {
+  "yol": "res://modeller/hazir/cam_karli_4/cam_karli_4_lod1.glb",
+  "boyut_m": [
+   3.07,
+   3.73,
+   2.9
+  ],
+  "ucgen": 344,
+  "aciklama_tr": "Genç karlı köknar (uzak LOD)",
+  "dugumler": [
+   "cam_karli_4_lod1"
+  ],
+  "mb": 0.02,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_5": {
+  "yol": "res://modeller/hazir/cam_karli_5/cam_karli_5.glb",
+  "boyut_m": [
+   1.65,
+   1.8,
+   1.66
+  ],
+  "ucgen": 2492,
+  "aciklama_tr": "Karlı küçük fidan",
+  "dugumler": [
+   "cam_karli_5"
+  ],
+  "mb": 0.1,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cam_karli_5_lod1": {
+  "yol": "res://modeller/hazir/cam_karli_5/cam_karli_5_lod1.glb",
+  "boyut_m": [
+   1.7,
+   1.8,
+   1.72
+  ],
+  "ucgen": 280,
+  "aciklama_tr": "Karlı küçük fidan (uzak LOD)",
+  "dugumler": [
+   "cam_karli_5_lod1"
+  ],
+  "mb": 0.02,
+  "kaynak": "kendi uretimimiz; doku: fir_tree_01 / pine_bark (Poly Haven CC0)"
+ },
+ "cay_takimi": {
+  "yol": "res://modeller/hazir/cay_takimi/cay_takimi.glb",
+  "boyut_m": [
+   0.918,
+   0.165,
+   0.484
+  ],
+  "ucgen": 11986,
+  "dugumler": [
+   "tea_set_01_cup_small_01",
+   "tea_set_01_cup_small_02",
+   "tea_set_01_plate_large_circular_03",
+   "tea_set_01_plate_large_square_01",
+   "tea_set_01_saucer_circular_03",
+   "tea_set_01_saucer_circular_04",
+   "tea_set_01_sugar_cup_01",
+   "tea_set_01_sugar_cup_01_lid",
+   "tea_set_01_teapot_01",
+   "tea_set_01_teapot_01_lid"
+  ],
+  "mb": 1.67,
+  "aciklama_tr": "Porselen çay takımı",
+  "kaynak": "polyhaven.com/a/tea_set_01"
+ },
+ "caydanlik": {
+  "yol": "res://modeller/hazir/caydanlik/caydanlik.glb",
+  "boyut_m": [
+   0.321,
+   0.305,
+   0.248
+  ],
+  "ucgen": 4999,
+  "dugumler": [
+   "caydanlik"
+  ],
+  "mb": 2.16,
+  "aciklama_tr": "Eski metal çaydanlık",
+  "kaynak": "polyhaven.com/a/vintage_electric_kettle"
+ },
+ "cerceve_ayakli": {
+  "yol": "res://modeller/hazir/cerceve_ayakli/cerceve_ayakli.glb",
+  "boyut_m": [
+   0.1,
+   0.25,
+   0.201
+  ],
+  "ucgen": 1634,
+  "dugumler": [
+   "cerceve_ayakli"
+  ],
+  "mb": 0.43,
+  "aciklama_tr": "Masa üstü fotoğraf çerçevesi",
+  "kaynak": "polyhaven.com/a/standing_picture_frame_01"
+ },
+ "cerceve_oval": {
+  "yol": "res://modeller/hazir/cerceve_oval/cerceve_oval.glb",
+  "boyut_m": [
+   0.385,
+   0.503,
+   0.032
+  ],
+  "ucgen": 3999,
+  "dugumler": [
+   "cerceve_oval"
+  ],
+  "mb": 0.71,
+  "aciklama_tr": "Oval ahşap duvar çerçevesi",
+  "kaynak": "polyhaven.com/a/hanging_picture_frame_03"
+ },
+ "cikrik": {
+  "yol": "res://modeller/hazir/cikrik/cikrik.glb",
+  "boyut_m": [
+   0.489,
+   0.966,
+   1.025
+  ],
+  "ucgen": 10000,
+  "dugumler": [
+   "cikrik"
+  ],
+  "mb": 2.9,
+  "aciklama_tr": "Yün çıkrığı (dokuma odası)",
+  "kaynak": "polyhaven.com/a/spinning_wheel_01"
+ },
+ "comlek": {
+  "yol": "res://modeller/hazir/comlek/comlek.glb",
+  "boyut_m": [
+   0.656,
+   0.372,
+   0.502
+  ],
+  "ucgen": 3592,
+  "dugumler": [
+   "comlek"
+  ],
+  "mb": 1.64,
+  "aciklama_tr": "Kapaklı toprak güveç",
+  "kaynak": "polyhaven.com/a/ceramic_pot"
+ },
+ "cuval_1": {
+  "yol": "res://modeller/hazir/cuval_1/cuval_1.glb",
+  "boyut_m": [
+   0.588,
+   0.839,
+   0.467
+  ],
+  "ucgen": 1606,
+  "aciklama_tr": "Dolu çuval",
+  "dugumler": [
+   "cuval_1"
+  ],
+  "mb": 0.04,
+  "kaynak": "kendi uretimimiz"
+ },
+ "cuval_2": {
+  "yol": "res://modeller/hazir/cuval_2/cuval_2.glb",
+  "boyut_m": [
+   0.543,
+   0.639,
+   0.447
+  ],
+  "ucgen": 1606,
+  "aciklama_tr": "Yana yatkın küçük çuval",
+  "dugumler": [
+   "cuval_2"
+  ],
+  "mb": 0.04,
+  "kaynak": "kendi uretimimiz"
+ },
+ "devrik_govde": {
+  "yol": "res://modeller/hazir/devrik_govde/devrik_govde.glb",
+  "boyut_m": [
+   3.05,
+   0.289,
+   0.277
+  ],
+  "ucgen": 10000,
+  "dugumler": [
+   "devrik_govde"
+  ],
+  "mb": 0.33,
+  "aciklama_tr": "Devrilmiş kuru gövde",
+  "kaynak": "polyhaven.com/a/dead_tree_trunk"
+ },
+ "devrik_govde_2": {
+  "yol": "res://modeller/hazir/devrik_govde_2/devrik_govde_2.glb",
+  "boyut_m": [
+   4.055,
+   1.054,
+   1.057
+  ],
+  "ucgen": 10000,
+  "dugumler": [
+   "devrik_govde_2"
+  ],
+  "mb": 0.43,
+  "aciklama_tr": "Kırık devrik gövde",
+  "kaynak": "polyhaven.com/a/dead_tree_trunk_02"
+ },
+ "devrik_govde_2_karli": {
+  "yol": "res://modeller/hazir/devrik_govde_2_karli/devrik_govde_2_karli.glb",
+  "boyut_m": [
+   4.055,
+   1.162,
+   1.057
+  ],
+  "ucgen": 11570,
+  "dugumler": [
+   "dead_tree_trunk_02",
+   "dead_tree_trunk_02_kar"
+  ],
+  "mb": 0.47,
+  "aciklama_tr": "Karlı: Kırık devrik gövde",
+  "kaynak": "polyhaven.com/a/dead_tree_trunk_02"
+ },
+ "devrik_govde_karli": {
+  "yol": "res://modeller/hazir/devrik_govde_karli/devrik_govde_karli.glb",
+  "boyut_m": [
+   3.05,
+   0.321,
+   0.277
+  ],
+  "ucgen": 10982,
+  "dugumler": [
+   "dead_tree_trunk",
+   "dead_tree_trunk_kar"
+  ],
+  "mb": 0.35,
+  "aciklama_tr": "Karlı: Devrilmiş kuru gövde",
+  "kaynak": "polyhaven.com/a/dead_tree_trunk"
+ },
+ "dolap_alcak": {
+  "yol": "res://modeller/hazir/dolap_alcak/dolap_alcak.glb",
+  "boyut_m": [
+   1.195,
+   1.182,
+   0.617
+  ],
+  "ucgen": 2227,
+  "dugumler": [
+   "painted_wooden_cabinet",
+   "painted_wooden_cabinet_door_01",
+   "painted_wooden_cabinet_door_02",
+   "painted_wooden_cabinet_drawer_01",
+   "painted_wooden_cabinet_drawer_02"
+  ],
+  "mb": 6.82,
+  "aciklama_tr": "Eski boyalı mutfak dolabı",
+  "kaynak": "polyhaven.com/a/painted_wooden_cabinet"
+ },
+ "dolap_yuksek": {
+  "yol": "res://modeller/hazir/dolap_yuksek/dolap_yuksek.glb",
+  "boyut_m": [
+   0.997,
+   2.569,
+   0.722
+  ],
+  "ucgen": 966,
+  "dugumler": [
+   "painted_wooden_cabinet_02",
+   "painted_wooden_cabinet_02_door",
+   "painted_wooden_cabinet_02_drawer"
+  ],
+  "mb": 6.18,
+  "aciklama_tr": "Mavi boyalı yüksek raflı dolap",
+  "kaynak": "polyhaven.com/a/painted_wooden_cabinet_02"
+ },
+ "duy_zincirli": {
+  "yol": "res://modeller/hazir/duy_zincirli/duy_zincirli.glb",
+  "boyut_m": [
+   0.11,
+   0.165,
+   0.11
+  ],
+  "ucgen": 2999,
+  "dugumler": [
+   "duy_zincirli"
+  ],
+  "mb": 1.9,
+  "aciklama_tr": "Zincirli tavan duyu",
+  "kaynak": "polyhaven.com/a/pull_chain_light_socket"
+ },
+ "el_feneri": {
+  "yol": "res://modeller/hazir/el_feneri/el_feneri.glb",
+  "boyut_m": [
+   0.096,
+   0.144,
+   0.305
+  ],
+  "ucgen": 4999,
+  "dugumler": [
+   "el_feneri"
+  ],
+  "mb": 1.67,
+  "aciklama_tr": "Eski el feneri",
+  "kaynak": "polyhaven.com/a/vintage_flashlight"
+ },
+ "fener_ahsap": {
+  "yol": "res://modeller/hazir/fener_ahsap/fener_ahsap.glb",
+  "boyut_m": [
+   0.221,
+   0.53,
+   0.235
+  ],
+  "ucgen": 4998,
+  "dugumler": [
+   "wooden_lantern_01",
+   "wooden_lantern_01_door",
+   "wooden_lantern_01_handle"
+  ],
+  "mb": 2.73,
+  "aciklama_tr": "Ahşap kasalı mum feneri",
+  "kaynak": "polyhaven.com/a/wooden_lantern_01"
+ },
+ "fener_gemici": {
+  "yol": "res://modeller/hazir/fener_gemici/fener_gemici.glb",
+  "boyut_m": [
+   0.122,
+   0.294,
+   0.097
+  ],
+  "ucgen": 6000,
+  "dugumler": [
+   "fener_gemici"
+  ],
+  "mb": 0.79,
+  "aciklama_tr": "Gemici feneri",
+  "kaynak": "polyhaven.com/a/Lantern_01"
+ },
+ "fici": {
+  "yol": "res://modeller/hazir/fici/fici.glb",
+  "boyut_m": [
+   0.742,
+   0.871,
+   0.756
+  ],
+  "ucgen": 5000,
+  "dugumler": [
+   "fici"
+  ],
+  "mb": 0.78,
+  "aciklama_tr": "Ahşap fıçı",
+  "kaynak": "polyhaven.com/a/wine_barrel_01"
+ },
+ "gugum": {
+  "yol": "res://modeller/hazir/gugum/gugum.glb",
+  "boyut_m": [
+   0.197,
+   0.288,
+   0.196
+  ],
+  "ucgen": 3000,
+  "dugumler": [
+   "gugum"
+  ],
+  "mb": 1.99,
+  "aciklama_tr": "Süt güğümü",
+  "kaynak": "polyhaven.com/a/metal_jug"
+ },
+ "ibrik_cinko": {
+  "yol": "res://modeller/hazir/ibrik_cinko/ibrik_cinko.glb",
+  "boyut_m": [
+   0.191,
+   0.197,
+   0.452
+  ],
+  "ucgen": 3999,
+  "dugumler": [
+   "ibrik_cinko"
+  ],
+  "mb": 2.42,
+  "aciklama_tr": "Çinko sulama kabı",
+  "kaynak": "polyhaven.com/a/watering_can_metal_01"
+ },
+ "ip_kangal": {
+  "yol": "res://modeller/hazir/ip_kangal/ip_kangal.glb",
+  "boyut_m": [
+   0.438,
+   0.1,
+   0.419
+  ],
+  "ucgen": 4092,
+  "aciklama_tr": "Kangal kendir ip (fırtınada ip hattı)",
+  "dugumler": [
+   "ip_kangal"
+  ],
+  "mb": 0.1,
+  "kaynak": "kendi uretimimiz"
+ },
+ "kanepe_ahsap": {
+  "yol": "res://modeller/hazir/kanepe_ahsap/kanepe_ahsap.glb",
+  "boyut_m": [
+   2.452,
+   1.281,
+   0.787
+  ],
+  "ucgen": 5826,
+  "dugumler": [
+   "kanepe_ahsap"
+  ],
+  "mb": 7.84,
+  "aciklama_tr": "Boyalı ahşap kanepe",
+  "kaynak": "polyhaven.com/a/painted_wooden_sofa"
+ },
+ "karyola_demir": {
+  "yol": "res://modeller/hazir/karyola_demir/karyola_demir.glb",
+  "boyut_m": [
+   0.905,
+   1.201,
+   2.002
+  ],
+  "ucgen": 11999,
+  "dugumler": [
+   "karyola_demir"
+  ],
+  "mb": 9.79,
+  "aciklama_tr": "Eski demir karyola (yataksız, altına saklanılabilir)",
+  "kaynak": "polyhaven.com/a/old_bed_frame"
+ },
+ "kasa_1": {
+  "yol": "res://modeller/hazir/kasa_1/kasa_1.glb",
+  "boyut_m": [
+   0.824,
+   0.35,
+   0.409
+  ],
+  "ucgen": 3998,
+  "dugumler": [
+   "wooden_crate_01",
+   "wooden_crate_01_latch",
+   "wooden_crate_01_lid"
+  ],
+  "mb": 2.21,
+  "aciklama_tr": "Kulplu ahşap sandık kasa",
+  "kaynak": "polyhaven.com/a/wooden_crate_01"
+ },
+ "kasa_2": {
+  "yol": "res://modeller/hazir/kasa_2/kasa_2.glb",
+  "boyut_m": [
+   0.529,
+   0.464,
+   1.166
+  ],
+  "ucgen": 3998,
+  "dugumler": [
+   "wooden_crate_02_crate",
+   "wooden_crate_02_lid"
+  ],
+  "mb": 2.21,
+  "aciklama_tr": "Ahşap kasa",
+  "kaynak": "polyhaven.com/a/wooden_crate_02"
+ },
+ "kase_ahsap": {
+  "yol": "res://modeller/hazir/kase_ahsap/kase_ahsap.glb",
+  "boyut_m": [
+   0.313,
+   0.094,
+   0.309
+  ],
+  "ucgen": 2500,
+  "dugumler": [
+   "kase_ahsap"
+  ],
+  "mb": 1.72,
+  "aciklama_tr": "Oyma ahşap kase",
+  "kaynak": "polyhaven.com/a/wooden_bowl_01"
+ },
+ "kasetcalar": {
+  "yol": "res://modeller/hazir/kasetcalar/kasetcalar.glb",
+  "boyut_m": [
+   0.172,
+   0.13,
+   0.04
+  ],
+  "ucgen": 7999,
+  "dugumler": [
+   "portable_cassette_player",
+   "portable_cassette_player_casette",
+   "portable_cassette_player_lid"
+  ],
+  "mb": 2.38,
+  "aciklama_tr": "Taşınabilir kasetçalar ve kaset",
+  "kaynak": "polyhaven.com/a/portable_cassette_player"
+ },
+ "kasik_tahta": {
+  "yol": "res://modeller/hazir/kasik_tahta/kasik_tahta.glb",
+  "boyut_m": [
+   0.087,
+   0.025,
+   0.278
+  ],
+  "ucgen": 1500,
+  "dugumler": [
+   "kasik_tahta"
+  ],
+  "mb": 2.09,
+  "aciklama_tr": "Tahta kaşık",
+  "kaynak": "polyhaven.com/a/wooden_spoon"
+ },
+ "kaya_buyuk": {
+  "yol": "res://modeller/hazir/kaya_buyuk/kaya_buyuk.glb",
+  "boyut_m": [
+   1.282,
+   1.0,
+   1.829
+  ],
+  "ucgen": 6000,
+  "dugumler": [
+   "kaya_buyuk"
+  ],
+  "mb": 0.27,
+  "aciklama_tr": "Büyük kaya",
+  "kaynak": "polyhaven.com/a/boulder_01"
+ },
+ "kaya_buyuk_karli": {
+  "yol": "res://modeller/hazir/kaya_buyuk_karli/kaya_buyuk_karli.glb",
+  "boyut_m": [
+   1.282,
+   1.096,
+   1.829
+  ],
+  "ucgen": 10000,
+  "dugumler": [
+   "boulder_01",
+   "boulder_01_kar"
+  ],
+  "mb": 0.38,
+  "aciklama_tr": "Karlı: Büyük kaya",
+  "kaynak": "polyhaven.com/a/boulder_01"
+ },
+ "kaya_grup_1": {
+  "yol": "res://modeller/hazir/kaya_grup_1/kaya_grup_1.glb",
+  "boyut_m": [
+   2.235,
+   1.468,
+   3.369
+  ],
+  "ucgen": 3136,
+  "dugumler": [
+   "kaya_grup_1"
+  ],
+  "mb": 0.1,
+  "aciklama_tr": "Yosunlu büyük kaya (bahçe/orman) (1)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_1_karli": {
+  "yol": "res://modeller/hazir/kaya_grup_1_karli/kaya_grup_1_karli.glb",
+  "boyut_m": [
+   2.235,
+   1.56,
+   3.369
+  ],
+  "ucgen": 7136,
+  "dugumler": [
+   "kaya_grup_1",
+   "kaya_grup_1_kar"
+  ],
+  "mb": 0.19,
+  "aciklama_tr": "Karlı: Yosunlu büyük kaya (bahçe/orman) (1)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_2": {
+  "yol": "res://modeller/hazir/kaya_grup_2/kaya_grup_2.glb",
+  "boyut_m": [
+   2.127,
+   1.77,
+   1.966
+  ],
+  "ucgen": 3019,
+  "dugumler": [
+   "kaya_grup_2"
+  ],
+  "mb": 0.08,
+  "aciklama_tr": "Yosunlu büyük kaya (bahçe/orman) (2)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_2_karli": {
+  "yol": "res://modeller/hazir/kaya_grup_2_karli/kaya_grup_2_karli.glb",
+  "boyut_m": [
+   2.127,
+   1.857,
+   1.966
+  ],
+  "ucgen": 7018,
+  "dugumler": [
+   "kaya_grup_2",
+   "kaya_grup_2_kar"
+  ],
+  "mb": 0.19,
+  "aciklama_tr": "Karlı: Yosunlu büyük kaya (bahçe/orman) (2)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_3": {
+  "yol": "res://modeller/hazir/kaya_grup_3/kaya_grup_3.glb",
+  "boyut_m": [
+   2.654,
+   1.263,
+   3.265
+  ],
+  "ucgen": 3134,
+  "dugumler": [
+   "kaya_grup_3"
+  ],
+  "mb": 0.11,
+  "aciklama_tr": "Yosunlu büyük kaya (bahçe/orman) (3)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_3_karli": {
+  "yol": "res://modeller/hazir/kaya_grup_3_karli/kaya_grup_3_karli.glb",
+  "boyut_m": [
+   2.654,
+   1.359,
+   3.265
+  ],
+  "ucgen": 7132,
+  "dugumler": [
+   "kaya_grup_3",
+   "kaya_grup_3_kar"
+  ],
+  "mb": 0.21,
+  "aciklama_tr": "Karlı: Yosunlu büyük kaya (bahçe/orman) (3)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_4": {
+  "yol": "res://modeller/hazir/kaya_grup_4/kaya_grup_4.glb",
+  "boyut_m": [
+   1.818,
+   1.207,
+   2.999
+  ],
+  "ucgen": 4718,
+  "dugumler": [
+   "kaya_grup_4"
+  ],
+  "mb": 0.11,
+  "aciklama_tr": "Yosunlu büyük kaya (bahçe/orman) (4)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_4_karli": {
+  "yol": "res://modeller/hazir/kaya_grup_4_karli/kaya_grup_4_karli.glb",
+  "boyut_m": [
+   1.818,
+   1.309,
+   2.999
+  ],
+  "ucgen": 8718,
+  "dugumler": [
+   "kaya_grup_4",
+   "kaya_grup_4_kar"
+  ],
+  "mb": 0.21,
+  "aciklama_tr": "Karlı: Yosunlu büyük kaya (bahçe/orman) (4)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_5": {
+  "yol": "res://modeller/hazir/kaya_grup_5/kaya_grup_5.glb",
+  "boyut_m": [
+   2.127,
+   1.257,
+   2.757
+  ],
+  "ucgen": 2564,
+  "dugumler": [
+   "kaya_grup_5"
+  ],
+  "mb": 0.07,
+  "aciklama_tr": "Yosunlu büyük kaya (bahçe/orman) (5)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_5_karli": {
+  "yol": "res://modeller/hazir/kaya_grup_5_karli/kaya_grup_5_karli.glb",
+  "boyut_m": [
+   2.127,
+   1.347,
+   2.757
+  ],
+  "ucgen": 6563,
+  "dugumler": [
+   "kaya_grup_5",
+   "kaya_grup_5_kar"
+  ],
+  "mb": 0.17,
+  "aciklama_tr": "Karlı: Yosunlu büyük kaya (bahçe/orman) (5)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_6": {
+  "yol": "res://modeller/hazir/kaya_grup_6/kaya_grup_6.glb",
+  "boyut_m": [
+   2.106,
+   1.097,
+   2.075
+  ],
+  "ucgen": 1424,
+  "dugumler": [
+   "kaya_grup_6"
+  ],
+  "mb": 0.04,
+  "aciklama_tr": "Yosunlu büyük kaya (bahçe/orman) (6)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kaya_grup_6_karli": {
+  "yol": "res://modeller/hazir/kaya_grup_6_karli/kaya_grup_6_karli.glb",
+  "boyut_m": [
+   2.106,
+   1.188,
+   2.075
+  ],
+  "ucgen": 5424,
+  "dugumler": [
+   "kaya_grup_6",
+   "kaya_grup_6_kar"
+  ],
+  "mb": 0.14,
+  "aciklama_tr": "Karlı: Yosunlu büyük kaya (bahçe/orman) (6)",
+  "kaynak": "polyhaven.com/a/rock_moss_set_01"
+ },
+ "kazan_bakir": {
+  "yol": "res://modeller/hazir/kazan_bakir/kazan_bakir.glb",
+  "boyut_m": [
+   0.302,
+   0.291,
+   0.302
+  ],
+  "ucgen": 3760,
+  "dugumler": [
+   "kazan_bakir"
+  ],
+  "mb": 1.52,
+  "aciklama_tr": "Kapaklı bakır kazan",
+  "kaynak": "polyhaven.com/a/brass_pot_01"
+ },
+ "kesme_tahtasi": {
+  "yol": "res://modeller/hazir/kesme_tahtasi/kesme_tahtasi.glb",
+  "boyut_m": [
+   0.45,
+   0.041,
+   0.247
+  ],
+  "ucgen": 1000,
+  "dugumler": [
+   "kesme_tahtasi"
+  ],
+  "mb": 2.15,
+  "aciklama_tr": "Kesme tahtası",
+  "kaynak": "polyhaven.com/a/wooden_cutting_board"
+ },
+ "kitap_dizisi": {
+  "yol": "res://modeller/hazir/kitap_dizisi/kitap_dizisi.glb",
+  "boyut_m": [
+   0.551,
+   0.237,
+   0.163
+  ],
+  "ucgen": 3000,
+  "dugumler": [
+   "kitap_dizisi"
+  ],
+  "mb": 0.8,
+  "aciklama_tr": "Ciltli kitap dizisi",
+  "kaynak": "polyhaven.com/a/book_encyclopedia_set_01"
+ },
+ "komodin": {
+  "yol": "res://modeller/hazir/komodin/komodin.glb",
+  "boyut_m": [
+   0.505,
+   0.616,
+   0.509
+  ],
+  "ucgen": 470,
+  "dugumler": [
+   "painted_wooden_nightstand",
+   "painted_wooden_nightstand_drawer"
+  ],
+  "mb": 2.33,
+  "aciklama_tr": "Mavi boyalı çekmeceli komodin",
+  "kaynak": "polyhaven.com/a/painted_wooden_nightstand"
+ },
+ "konsol_cekmeceli": {
+  "yol": "res://modeller/hazir/konsol_cekmeceli/konsol_cekmeceli.glb",
+  "boyut_m": [
+   1.201,
+   1.212,
+   0.581
+  ],
+  "ucgen": 3897,
+  "dugumler": [
+   "GothicCommode_01",
+   "GothicCommode_01_door01",
+   "GothicCommode_01_door02",
+   "GothicCommode_01_door03"
+  ],
+  "mb": 1.66,
+  "aciklama_tr": "Koyu ahşap çekmeceli konsol",
+  "kaynak": "polyhaven.com/a/GothicCommode_01"
+ },
+ "kova_ahsap": {
+  "yol": "res://modeller/hazir/kova_ahsap/kova_ahsap.glb",
+  "boyut_m": [
+   0.367,
+   0.55,
+   0.342
+  ],
+  "ucgen": 4000,
+  "dugumler": [
+   "kova_ahsap"
+  ],
+  "mb": 2.33,
+  "aciklama_tr": "Ahşap su kovası",
+  "kaynak": "polyhaven.com/a/wooden_bucket_01"
+ },
+ "kurek": {
+  "yol": "res://modeller/hazir/kurek/kurek.glb",
+  "boyut_m": [
+   0.168,
+   1.101,
+   0.046
+  ],
+  "ucgen": 3000,
+  "dugumler": [
+   "kurek"
+  ],
+  "mb": 2.22,
+  "aciklama_tr": "Paslı bel küreği",
+  "kaynak": "polyhaven.com/a/rusted_spade_01"
+ },
+ "kuru_dal_1": {
+  "yol": "res://modeller/hazir/kuru_dal_1/kuru_dal_1.glb",
+  "boyut_m": [
+   0.324,
+   0.341,
+   1.298
+  ],
+  "ucgen": 1411,
+  "dugumler": [
+   "kuru_dal_1"
+  ],
+  "mb": 0.06,
+  "aciklama_tr": "Kuru dal parçası (1)",
+  "kaynak": "polyhaven.com/a/dry_branches_medium_01"
+ },
+ "kuru_dal_2": {
+  "yol": "res://modeller/hazir/kuru_dal_2/kuru_dal_2.glb",
+  "boyut_m": [
+   0.149,
+   0.142,
+   1.039
+  ],
+  "ucgen": 1250,
+  "dugumler": [
+   "kuru_dal_2"
+  ],
+  "mb": 0.06,
+  "aciklama_tr": "Kuru dal parçası (2)",
+  "kaynak": "polyhaven.com/a/dry_branches_medium_01"
+ },
+ "kuru_dal_3": {
+  "yol": "res://modeller/hazir/kuru_dal_3/kuru_dal_3.glb",
+  "boyut_m": [
+   0.129,
+   0.142,
+   0.775
+  ],
+  "ucgen": 1336,
+  "dugumler": [
+   "kuru_dal_3"
+  ],
+  "mb": 0.06,
+  "aciklama_tr": "Kuru dal parçası (3)",
+  "kaynak": "polyhaven.com/a/dry_branches_medium_01"
+ },
+ "kutuk": {
+  "yol": "res://modeller/hazir/kutuk/kutuk.glb",
+  "boyut_m": [
+   0.613,
+   0.478,
+   0.626
+  ],
+  "ucgen": 310,
+  "aciklama_tr": "Odun kırma kütüğü",
+  "dugumler": [
+   "kutuk"
+  ],
+  "mb": 0.01,
+  "kaynak": "kendi uretimimiz"
+ },
+ "kutuk_karli": {
+  "yol": "res://modeller/hazir/kutuk_karli/kutuk_karli.glb",
+  "boyut_m": [
+   0.613,
+   0.478,
+   0.626
+  ],
+  "ucgen": 4308,
+  "aciklama_tr": "Karlı: Odun kırma kütüğü",
+  "dugumler": [
+   "kutuk_karli_govde",
+   "kutuk_karli_govde_kar"
+  ],
+  "mb": 0.11,
+  "kaynak": "kendi uretimimiz"
+ },
+ "lamba_gaz": {
+  "yol": "res://modeller/hazir/lamba_gaz/lamba_gaz.glb",
+  "boyut_m": [
+   0.22,
+   0.802,
+   0.22
+  ],
+  "ucgen": 5002,
+  "dugumler": [
+   "vintage_oil_lamp",
+   "vintage_oil_lamp_flame",
+   "vintage_oil_lamp_glass"
+  ],
+  "mb": 1.99,
+  "aciklama_tr": "Porselen gövdeli gaz lambası",
+  "kaynak": "polyhaven.com/a/vintage_oil_lamp"
+ },
+ "legen_bakir": {
+  "yol": "res://modeller/hazir/legen_bakir/legen_bakir.glb",
+  "boyut_m": [
+   0.367,
+   0.109,
+   0.302
+  ],
+  "ucgen": 3344,
+  "dugumler": [
+   "legen_bakir"
+  ],
+  "mb": 1.41,
+  "aciklama_tr": "Geniş bakır tencere",
+  "kaynak": "polyhaven.com/a/brass_pot_02"
+ },
+ "masa_boyali": {
+  "yol": "res://modeller/hazir/masa_boyali/masa_boyali.glb",
+  "boyut_m": [
+   2.406,
+   0.959,
+   1.137
+  ],
+  "ucgen": 600,
+  "dugumler": [
+   "masa_boyali"
+  ],
+  "mb": 8.36,
+  "aciklama_tr": "Boyalı uzun köy masası",
+  "kaynak": "polyhaven.com/a/painted_wooden_table"
+ },
+ "masa_cekmeceli": {
+  "yol": "res://modeller/hazir/masa_cekmeceli/masa_cekmeceli.glb",
+  "boyut_m": [
+   0.916,
+   0.533,
+   0.44
+  ],
+  "ucgen": 3410,
+  "dugumler": [
+   "masa_cekmeceli"
+  ],
+  "mb": 0.41,
+  "aciklama_tr": "Küçük çekmeceli masa",
+  "kaynak": "polyhaven.com/a/small_wooden_table_01"
+ },
+ "masa_kare": {
+  "yol": "res://modeller/hazir/masa_kare/masa_kare.glb",
+  "boyut_m": [
+   1.134,
+   0.8,
+   0.706
+  ],
+  "ucgen": 196,
+  "dugumler": [
+   "masa_kare"
+  ],
+  "mb": 0.48,
+  "aciklama_tr": "Sade ahşap masa",
+  "kaynak": "polyhaven.com/a/wooden_table_02"
+ },
+ "masa_yuvarlak": {
+  "yol": "res://modeller/hazir/masa_yuvarlak/masa_yuvarlak.glb",
+  "boyut_m": [
+   1.399,
+   1.005,
+   1.399
+  ],
+  "ucgen": 8000,
+  "dugumler": [
+   "masa_yuvarlak"
+  ],
+  "mb": 0.54,
+  "aciklama_tr": "Yuvarlak ahşap masa",
+  "kaynak": "polyhaven.com/a/round_wooden_table_01"
+ },
+ "merdiven_seyyar": {
+  "yol": "res://modeller/hazir/merdiven_seyyar/merdiven_seyyar.glb",
+  "boyut_m": [
+   0.959,
+   1.335,
+   0.5
+  ],
+  "ucgen": 4000,
+  "dugumler": [
+   "merdiven_seyyar"
+  ],
+  "mb": 2.44,
+  "aciklama_tr": "Ahşap seyyar merdiven",
+  "kaynak": "polyhaven.com/a/wooden_ladder"
+ },
+ "odun_1": {
+  "yol": "res://modeller/hazir/odun_1/odun_1.glb",
+  "boyut_m": [
+   0.174,
+   0.088,
+   0.398
+  ],
+  "ucgen": 76,
+  "aciklama_tr": "Yarılmış odun (alınabilir)",
+  "dugumler": [
+   "odun_1"
+  ],
+  "mb": 0.01,
+  "kaynak": "kendi uretimimiz"
+ },
+ "odun_2": {
+  "yol": "res://modeller/hazir/odun_2/odun_2.glb",
+  "boyut_m": [
+   0.123,
+   0.087,
+   0.345
+  ],
+  "ucgen": 44,
+  "aciklama_tr": "Yarılmış odun (alınabilir)",
+  "dugumler": [
+   "odun_2"
+  ],
+  "mb": 0.01,
+  "kaynak": "kendi uretimimiz"
+ },
+ "odun_yigini": {
+  "yol": "res://modeller/hazir/odun_yigini/odun_yigini.glb",
+  "boyut_m": [
+   1.589,
+   0.736,
+   0.48
+  ],
+  "ucgen": 3568,
+  "aciklama_tr": "İstiflenmiş odun yığını",
+  "dugumler": [
+   "odun_yigini"
+  ],
+  "mb": 0.14,
+  "kaynak": "kendi uretimimiz"
+ },
+ "odun_yigini_karli": {
+  "yol": "res://modeller/hazir/odun_yigini_karli/odun_yigini_karli.glb",
+  "boyut_m": [
+   1.589,
+   0.736,
+   0.48
+  ],
+  "ucgen": 7568,
+  "aciklama_tr": "Karlı: İstiflenmiş odun yığını",
+  "dugumler": [
+   "odun_yigini_karli_govde",
+   "odun_yigini_karli_govde_kar"
+  ],
+  "mb": 0.29,
+  "kaynak": "kendi uretimimiz"
+ },
+ "raf_buyuk": {
+  "yol": "res://modeller/hazir/raf_buyuk/raf_buyuk.glb",
+  "boyut_m": [
+   1.374,
+   2.063,
+   0.581
+  ],
+  "ucgen": 8000,
+  "dugumler": [
+   "raf_buyuk"
+  ],
+  "mb": 10.31,
+  "aciklama_tr": "Yıpranmış büyük ahşap raf",
+  "kaynak": "polyhaven.com/a/wooden_bookshelf_worn"
+ },
+ "raf_duvar": {
+  "yol": "res://modeller/hazir/raf_duvar/raf_duvar.glb",
+  "boyut_m": [
+   0.511,
+   1.125,
+   0.367
+  ],
+  "ucgen": 524,
+  "dugumler": [
+   "raf_duvar"
+  ],
+  "mb": 2.29,
+  "aciklama_tr": "Kırmızı boyalı küçük duvar rafı",
+  "kaynak": "polyhaven.com/a/painted_wooden_shelves"
+ },
+ "saat_ayakli": {
+  "yol": "res://modeller/hazir/saat_ayakli/saat_ayakli.glb",
+  "boyut_m": [
+   0.626,
+   2.191,
+   0.427
+  ],
+  "ucgen": 8582,
+  "dugumler": [
+   "vintage_grandfather_clock_01_Body",
+   "vintage_grandfather_clock_01_HourHand",
+   "vintage_grandfather_clock_01_MinuteHand"
+  ],
+  "mb": 7.13,
+  "aciklama_tr": "Ayaklı sarkaçlı saat",
+  "kaynak": "polyhaven.com/a/vintage_grandfather_clock_01"
+ },
+ "saat_calar": {
+  "yol": "res://modeller/hazir/saat_calar/saat_calar.glb",
+  "boyut_m": [
+   0.132,
+   0.174,
+   0.067
+  ],
+  "ucgen": 5029,
+  "dugumler": [
+   "alarm_clock_01",
+   "houd_hand",
+   "minute_hand",
+   "second_hand"
+  ],
+  "mb": 1.55,
+  "aciklama_tr": "Çalar saat",
+  "kaynak": "polyhaven.com/a/alarm_clock_01"
+ },
+ "saat_masa": {
+  "yol": "res://modeller/hazir/saat_masa/saat_masa.glb",
+  "boyut_m": [
+   0.342,
+   0.16,
+   0.126
+  ],
+  "ucgen": 4998,
+  "dugumler": [
+   "mantel_clock_01",
+   "mantel_clock_01_glass"
+  ],
+  "mb": 1.97,
+  "aciklama_tr": "Ahşap masa saati",
+  "kaynak": "polyhaven.com/a/mantel_clock_01"
+ },
+ "sallanan_sandalye": {
+  "yol": "res://modeller/hazir/sallanan_sandalye/sallanan_sandalye.glb",
+  "boyut_m": [
+   0.708,
+   0.995,
+   0.833
+  ],
+  "ucgen": 11000,
+  "dugumler": [
+   "sallanan_sandalye"
+  ],
+  "mb": 1.79,
+  "aciklama_tr": "Ahşap sallanan sandalye (ninenin)",
+  "kaynak": "polyhaven.com/a/Rockingchair_01"
+ },
+ "samdan_ahsap": {
+  "yol": "res://modeller/hazir/samdan_ahsap/samdan_ahsap.glb",
+  "boyut_m": [
+   0.097,
+   0.22,
+   0.099
+  ],
+  "ucgen": 2499,
+  "dugumler": [
+   "samdan_ahsap"
+  ],
+  "mb": 2.49,
+  "aciklama_tr": "Ahşap şamdan ve mum",
+  "kaynak": "polyhaven.com/a/wooden_candlestick"
+ },
+ "sandalye_beyaz": {
+  "yol": "res://modeller/hazir/sandalye_beyaz/sandalye_beyaz.glb",
+  "boyut_m": [
+   0.432,
+   0.956,
+   0.54
+  ],
+  "ucgen": 724,
+  "dugumler": [
+   "sandalye_beyaz"
+  ],
+  "mb": 0.49,
+  "aciklama_tr": "Boyası dökülmüş beyaz ahşap sandalye",
+  "kaynak": "polyhaven.com/a/painted_wooden_chair_01"
+ },
+ "sandalye_mavi": {
+  "yol": "res://modeller/hazir/sandalye_mavi/sandalye_mavi.glb",
+  "boyut_m": [
+   0.639,
+   1.264,
+   0.662
+  ],
+  "ucgen": 1246,
+  "dugumler": [
+   "sandalye_mavi"
+  ],
+  "mb": 2.59,
+  "aciklama_tr": "Soluk mavi boyalı eski sandalye",
+  "kaynak": "polyhaven.com/a/painted_wooden_chair_02"
+ },
+ "sandik": {
+  "yol": "res://modeller/hazir/sandik/sandik.glb",
+  "boyut_m": [
+   0.96,
+   0.619,
+   0.523
+  ],
+  "ucgen": 11995,
+  "dugumler": [
+   "treasure_chest_bottom",
+   "treasure_chest_handle_left",
+   "treasure_chest_handle_right",
+   "treasure_chest_lid",
+   "treasure_chest_lock"
+  ],
+  "mb": 10.93,
+  "aciklama_tr": "Demir kuşaklı eski çeyiz sandığı",
+  "kaynak": "polyhaven.com/a/treasure_chest"
+ },
+ "sedir": {
+  "yol": "res://modeller/hazir/sedir/sedir.glb",
+  "boyut_m": [
+   1.973,
+   1.127,
+   0.855
+  ],
+  "ucgen": 2715,
+  "dugumler": [
+   "sedir"
+  ],
+  "mb": 8.81,
+  "aciklama_tr": "Minderli eski sedir",
+  "kaynak": "polyhaven.com/a/vintage_day_bed"
+ },
+ "sepet_genis": {
+  "yol": "res://modeller/hazir/sepet_genis/sepet_genis.glb",
+  "boyut_m": [
+   0.385,
+   0.118,
+   0.294
+  ],
+  "ucgen": 4956,
+  "dugumler": [
+   "sepet_genis"
+  ],
+  "mb": 2.44,
+  "aciklama_tr": "Geniş hasır sepet",
+  "kaynak": "polyhaven.com/a/wicker_basket_01"
+ },
+ "sepet_kapakli": {
+  "yol": "res://modeller/hazir/sepet_kapakli/sepet_kapakli.glb",
+  "boyut_m": [
+   0.346,
+   0.2,
+   0.255
+  ],
+  "ucgen": 5000,
+  "dugumler": [
+   "sepet_kapakli"
+  ],
+  "mb": 2.96,
+  "aciklama_tr": "Kapaklı hasır küfe",
+  "kaynak": "polyhaven.com/a/wicker_basket_02"
+ },
+ "siseler_1": {
+  "yol": "res://modeller/hazir/siseler_1/siseler_1.glb",
+  "boyut_m": [
+   0.072,
+   0.331,
+   0.072
+  ],
+  "ucgen": 3238,
+  "dugumler": [
+   "siseler_1"
+  ],
+  "mb": 0.39,
+  "aciklama_tr": "Cam şişe (fırlatılabilir) (1)",
+  "kaynak": "polyhaven.com/a/wine_bottles_01"
+ },
+ "siseler_2": {
+  "yol": "res://modeller/hazir/siseler_2/siseler_2.glb",
+  "boyut_m": [
+   0.074,
+   0.298,
+   0.074
+  ],
+  "ucgen": 2586,
+  "dugumler": [
+   "siseler_2"
+  ],
+  "mb": 0.63,
+  "aciklama_tr": "Cam şişe (fırlatılabilir) (2)",
+  "kaynak": "polyhaven.com/a/wine_bottles_01"
+ },
+ "siseler_3": {
+  "yol": "res://modeller/hazir/siseler_3/siseler_3.glb",
+  "boyut_m": [
+   0.08,
+   0.306,
+   0.08
+  ],
+  "ucgen": 2398,
+  "dugumler": [
+   "siseler_3"
+  ],
+  "mb": 0.37,
+  "aciklama_tr": "Cam şişe (fırlatılabilir) (3)",
+  "kaynak": "polyhaven.com/a/wine_bottles_01"
+ },
+ "siseler_4": {
+  "yol": "res://modeller/hazir/siseler_4/siseler_4.glb",
+  "boyut_m": [
+   0.081,
+   0.316,
+   0.081
+  ],
+  "ucgen": 3774,
+  "dugumler": [
+   "siseler_4"
+  ],
+  "mb": 0.58,
+  "aciklama_tr": "Cam şişe (fırlatılabilir) (4)",
+  "kaynak": "polyhaven.com/a/wine_bottles_01"
+ },
+ "soba_varil": {
+  "yol": "res://modeller/hazir/soba_varil/soba_varil.glb",
+  "boyut_m": [
+   0.593,
+   0.856,
+   0.593
+  ],
+  "ucgen": 4999,
+  "dugumler": [
+   "soba_varil"
+  ],
+  "mb": 2.05,
+  "aciklama_tr": "Paslı varil soba",
+  "kaynak": "polyhaven.com/a/barrel_stove"
+ },
+ "supurge": {
+  "yol": "res://modeller/hazir/supurge/supurge.glb",
+  "boyut_m": [
+   0.49,
+   1.454,
+   0.113
+  ],
+  "ucgen": 5000,
+  "dugumler": [
+   "supurge"
+  ],
+  "mb": 3.65,
+  "aciklama_tr": "Uzun saplı fırça süpürge",
+  "kaynak": "polyhaven.com/a/wooden_broom"
+ },
+ "surahi_emaye": {
+  "yol": "res://modeller/hazir/surahi_emaye/surahi_emaye.glb",
+  "boyut_m": [
+   0.275,
+   0.211,
+   0.168
+  ],
+  "ucgen": 3000,
+  "dugumler": [
+   "surahi_emaye"
+  ],
+  "mb": 1.17,
+  "aciklama_tr": "Çiçekli emaye sürahi",
+  "kaynak": "polyhaven.com/a/jug_01"
+ },
+ "surgu_demir": {
+  "yol": "res://modeller/hazir/surgu_demir/surgu_demir.glb",
+  "boyut_m": [
+   0.205,
+   0.085,
+   0.075
+  ],
+  "ucgen": 3000,
+  "dugumler": [
+   "surgu_demir"
+  ],
+  "mb": 2.02,
+  "aciklama_tr": "Demir kapı sürgüsü",
+  "kaynak": "polyhaven.com/a/gate_latch_01"
+ },
+ "tabure_boyali": {
+  "yol": "res://modeller/hazir/tabure_boyali/tabure_boyali.glb",
+  "boyut_m": [
+   0.385,
+   0.579,
+   0.406
+  ],
+  "ucgen": 676,
+  "dugumler": [
+   "tabure_boyali"
+  ],
+  "mb": 2.07,
+  "aciklama_tr": "Boyalı ahşap tabure",
+  "kaynak": "polyhaven.com/a/painted_wooden_stool"
+ },
+ "tabure_kaba": {
+  "yol": "res://modeller/hazir/tabure_kaba/tabure_kaba.glb",
+  "boyut_m": [
+   0.265,
+   0.182,
+   0.183
+  ],
+  "ucgen": 3000,
+  "dugumler": [
+   "tabure_kaba"
+  ],
+  "mb": 2.68,
+  "aciklama_tr": "Kaba ahşaptan alçak iskemle",
+  "kaynak": "polyhaven.com/a/wooden_stool_02"
+ },
+ "tabure_tornali": {
+  "yol": "res://modeller/hazir/tabure_tornali/tabure_tornali.glb",
+  "boyut_m": [
+   0.425,
+   0.437,
+   0.443
+  ],
+  "ucgen": 4000,
+  "dugumler": [
+   "tabure_tornali"
+  ],
+  "mb": 1.57,
+  "aciklama_tr": "Tornalı yuvarlak tabure",
+  "kaynak": "polyhaven.com/a/wooden_stool_01"
+ },
+ "tas_firlatma": {
+  "yol": "res://modeller/hazir/tas_firlatma/tas_firlatma.glb",
+  "boyut_m": [
+   0.074,
+   0.033,
+   0.144
+  ],
+  "ucgen": 798,
+  "dugumler": [
+   "tas_firlatma"
+  ],
+  "mb": 1.82,
+  "aciklama_tr": "Fırlatılabilir küçük taş",
+  "kaynak": "polyhaven.com/a/rock_09"
+ },
+ "tava_bakir": {
+  "yol": "res://modeller/hazir/tava_bakir/tava_bakir.glb",
+  "boyut_m": [
+   0.191,
+   0.053,
+   0.45
+  ],
+  "ucgen": 3000,
+  "dugumler": [
+   "tava_bakir"
+  ],
+  "mb": 1.59,
+  "aciklama_tr": "Saplı bakır tava",
+  "kaynak": "polyhaven.com/a/brass_pan_01"
+ },
+ "tekne_ahsap": {
+  "yol": "res://modeller/hazir/tekne_ahsap/tekne_ahsap.glb",
+  "boyut_m": [
+   0.615,
+   0.35,
+   0.616
+  ],
+  "ucgen": 3999,
+  "dugumler": [
+   "tekne_ahsap"
+  ],
+  "mb": 2.45,
+  "aciklama_tr": "Geniş ahşap tekne",
+  "kaynak": "polyhaven.com/a/wooden_bucket_02"
+ },
+ "televizyon": {
+  "yol": "res://modeller/hazir/televizyon/televizyon.glb",
+  "boyut_m": [
+   0.6,
+   0.457,
+   0.471
+  ],
+  "ucgen": 1918,
+  "dugumler": [
+   "televizyon"
+  ],
+  "mb": 0.54,
+  "aciklama_tr": "Eski tüplü televizyon",
+  "kaynak": "polyhaven.com/a/Television_01"
+ },
+ "tencere_emaye": {
+  "yol": "res://modeller/hazir/tencere_emaye/tencere_emaye.glb",
+  "boyut_m": [
+   0.263,
+   0.178,
+   0.18
+  ],
+  "ucgen": 4000,
+  "dugumler": [
+   "tencere_emaye"
+  ],
+  "mb": 1.58,
+  "aciklama_tr": "Emaye tencere",
+  "kaynak": "polyhaven.com/a/pot_enamel_01"
+ },
+ "teneke_pasli": {
+  "yol": "res://modeller/hazir/teneke_pasli/teneke_pasli.glb",
+  "boyut_m": [
+   0.125,
+   0.152,
+   0.125
+  ],
+  "ucgen": 1000,
+  "dugumler": [
+   "teneke_pasli"
+  ],
+  "mb": 2.06,
+  "aciklama_tr": "Paslı teneke",
+  "kaynak": "polyhaven.com/a/can_rusted"
+ },
+ "testere": {
+  "yol": "res://modeller/hazir/testere/testere.glb",
+  "boyut_m": [
+   0.041,
+   0.167,
+   0.633
+  ],
+  "ucgen": 2548,
+  "dugumler": [
+   "testere"
+  ],
+  "mb": 2.48,
+  "aciklama_tr": "El testeresi",
+  "kaynak": "polyhaven.com/a/handsaw_wood"
+ },
+ "tokmak": {
+  "yol": "res://modeller/hazir/tokmak/tokmak.glb",
+  "boyut_m": [
+   0.112,
+   0.279,
+   0.023
+  ],
+  "ucgen": 2000,
+  "dugumler": [
+   "tokmak"
+  ],
+  "mb": 1.85,
+  "aciklama_tr": "Tahta tokmak",
+  "kaynak": "polyhaven.com/a/wooden_hammer_01"
+ },
+ "yaba": {
+  "yol": "res://modeller/hazir/yaba/yaba.glb",
+  "boyut_m": [
+   0.373,
+   1.572,
+   0.108
+  ],
+  "ucgen": 468,
+  "aciklama_tr": "Ahşap yaba (tırmık çatal)",
+  "dugumler": [
+   "yaba"
+  ],
+  "mb": 0.26,
+  "kaynak": "kendi uretimimiz"
+ }
+}

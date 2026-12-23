@@ -1,0 +1,169 @@
+# id | karakter | kanal | ton | metin
+# kanal: normal, telsiz, kaset, kapi (kapinin arkasindan), ruzgar (firtinada uzaktan), ic (fisilti/ic ses)
+# KURAL: sahte ve yaratik* karakterleri "kara" hecesini ASLA soylemez.
+## PROLOG
+p01 | elif | telsiz | merakli, usumus | Baba? Baba, duyuyor musun?
+p02 | yusuf | normal | sicak, yorgun | Duyuyorum kızım. Zinciri takıyorum, on dakikaya yanındayım.
+p03 | elif | telsiz | biraz huzursuz | Karabaş kapıya havlıyor. Susmuyor.
+p04 | yusuf | normal | yatistirici | Fırtınadandır. Sobanın yanından ayrılma, tamam mı?
+p05 | elif | telsiz | uslu | Tamam.
+p06 | elif | telsiz | sasirmis | Baba, kapıyı niye çalıyorsun? Anahtarın var ya.
+p07 | yusuf | normal | saskin | Ne kapısı Elif? Ben arabadayım.
+p08 | elif | telsiz | tedirgin, yavas | Ama... kapıdasın. Bana sesleniyorsun.
+p09 | yusuf | normal | gergin, kararli | Elif, beni iyi dinle. O kapıyı sakın açma.
+p10 | elif | telsiz | fisilti, korkmus | Senin sesinle konuşuyor baba.
+p11 | yusuf | normal | panik, bagirarak | Elif? Elif!
+p12 | yusuf | normal | nefes nefese | Geliyorum kızım. Dayan.
+p13 | yusuf | normal | nefes nefese | Işıklar... Işıklar söndü.
+## BOLUM 1
+b1_01 | yusuf | normal | endiseli | Kapı açık. Elif!
+b1_02 | yusuf | normal | seslenerek | Elif! Neredesin kızım?
+b1_03 | yusuf | normal | alcak ses | Çayı hâlâ sıcak. Uzağa gitmiş olamaz.
+b1_04 | yusuf | normal | huzursuz | Bunu bugün çizmiş. Kapının yanındaki kim?
+b1_05 | yusuf | normal | fisilti, korkmus | Bu ayak izleri çıplak. İçeri giriyor. Ama çıkan yok.
+b1_06 | elif | telsiz | fisilti | Baba, sesini duyuyorum. Ama hangisi sensin bilmiyorum.
+b1_07 | yusuf | normal | rahatlamis | Elif! Çok şükür. Neredesin?
+b1_08 | elif | telsiz | fisilti | Söyleyemem. O da dinliyor.
+b1_09 | yusuf | normal | sefkatli | Akıllı kızım benim. Tamam, söyleme. Sıcak mı orası?
+b1_10 | elif | telsiz | fisilti, usumus | Hayır. Camlar buz tuttu, dışarıyı göremiyorum. Ama burası senin gibi kokuyor.
+b1_11 | yusuf | normal | sefkatli, kararli | Sakın kıpırdama. Seni bulacağım.
+b1_12 | yusuf | normal | dusunceli | Sigorta atmış. Pano kilerde.
+b1_13 | yusuf | normal | dusunceli | Kiler kilitli. Ninem anahtarı hep mutfakta asardı.
+b1_14 | yusuf | normal | caninin sikkin | Sigorta yanmış. Yedeği buralarda, raflardadır.
+b1_15 | yusuf | normal | rahatlamis | Tamam. Işık geldi.
+b1_16 | yaratik_yusuf | telsiz | duz, ifadesiz, yavas | Elif. Kızım. Ahırdayım. Yanıma gel.
+b1_17 | yusuf | normal | dehset, fisilti | Bu benim sesim. Ama ben konuşmadım.
+b1_18 | yusuf | normal | panik | Elif, o ben değilim! Sakın gitme!
+b1_19 | elif | telsiz | aglamakli | Baba... iki tane sen var.
+b1_20 | yusuf | normal | fisilti | Yukarıda biri var.
+b1_21 | yusuf | normal | dusunceli | Hasan'ın odası. Otuz üç yıldır kilitli.
+## BOLUM 2
+b2_01 | yusuf | normal | dusunceli | Arka kapı kilitli. Ahırın anahtarı ninemin sandığındadır.
+b2_02 | yusuf | normal | dusunceli | Şifreli kilit. Dört hane. Ninem rakam aklında tutamazdı, mutlaka gözünün önünde duran bir şeydir.
+b2_03 | yusuf | normal | fisilti, nefes nefese | Gitti. Galiba gitti.
+b2_04 | yusuf | normal | alcak ses, hatirlayarak | Bu saat ben çocukken de üçü yirmi geçiyordu. Ninem hiç kurdurmazdı.
+b2_05 | yusuf | normal | farkina varmis | Üçü yirmi geçe. Tabii ya.
+b2_06 | yusuf | normal | huzunlu | Hasan'la ben. O kıştan birkaç ay önce.
+b2_07 | elif | telsiz | titreyerek | Baba, çok üşüyorum. Ahırdaki sensen... geleyim mi?
+b2_08 | yusuf | normal | panik, bagirarak | Hayır! Elif, hayır! Ahıra gitme!
+b2_09 | yusuf | normal | kararli | Duymadı. Ahıra gidiyor.
+b2_10 | yusuf | normal | fisilti | Saklanmam lazım.
+b2_11 | yusuf | normal | fisilti, korkmus | İçeride. Evin içinde.
+k1_01 | nermin | kaset | resmi, kibar | On dört Ağustos bin dokuz yüz yetmiş sekiz. Karaağaç köyü, kaynak kişi Zehra Karaca. Buyurun teyzeciğim.
+k1_02 | zehra | kaset | agir, sakin | Zemheri girdi mi, gece adını çağırana kapı açılmaz kızım.
+k1_03 | nermin | kaset | merakli | Neden?
+k1_04 | zehra | kaset | agir, sakin | Sesi tanıdık gelir. Anan olur, kardeşin olur. En çok kimi özlediysen, o olur.
+k1_05 | nermin | kaset | merakli | Karakoncolos mu diyorsunuz buna?
+k1_06 | zehra | kaset | uyararak | Adını içeride söyle. Dışarıda söyleme.
+k1_07 | nermin | kaset | merakli | Peki karşınıza çıkarsa ne yapılır?
+k1_08 | zehra | kaset | agir, korkutucu | Sorar. Kimsin der, nereden gelirsin der. Cevabının içinde kara lafı geçecek. Geçti mi durur.
+k1_09 | zehra | kaset | fisiltiya yakin | Geçmedi mi, sabah seni karın altında bulurlar.
+h_01 | hasan | kapi | zayif, cocuk | Yusuf... Yusuf, aç kapıyı.
+h_02 | hasan | kapi | titreyerek | Çok üşüdüm Yusuf. Ellerimi hissetmiyorum.
+h_03 | yusuf | normal | sarsilmis, fisilti | Hasan... Sen öldün. Otuz üç yıl oldu.
+h_04 | hasan | kapi | duz, soguk | O gece de açmadın.
+h_05 | yusuf | normal | kendini ikna ederek | Hayır. Hayır, bu o değil.
+k2_01 | nermin | kaset | kibar | İkinci kaset. Zehra teyze, siz hiç karşılaştınız mı?
+k2_02 | zehra | kaset | uzun sessizlikten sonra | Altmış birin zemherisinde kapıma geldi.
+k2_03 | nermin | kaset | alcak ses | O olduğunu nasıl anladınız?
+k2_04 | zehra | kaset | pisman | Anlamadım. Anlamanın bir yolu varmış. Ben o gece bilmiyordum.
+k2_05 | nermin | kaset | merakli | Ne yolu?
+k2_06 | zehra | kaset | sarsilmis | Kapat kızım şunu. Kapat.
+## BOLUM 3
+f_01 | meryem | ruzgar | uzaktan bagirarak | Yusuf! Buradayım! Bu tarafa!
+f_02 | hasan | ruzgar | uzaktan, aglamakli | Yusuf! Yolu bulamıyorum!
+f_03 | yusuf | normal | nefes nefese, kararli | Dinleme. Hiçbirini dinleme. Fenerleri takip et.
+f_04 | yaratik_yusuf | ruzgar | uzaktan, duz | Yusuf.
+a_01 | yusuf | normal | umutlu, alcak | Elif? Kızım, benim.
+a_02 | sahte | normal | duz, alcak | Baba?
+a_03 | yusuf | normal | rahatlamis, aglamakli | Buldum seni. Geçti kızım. Geçti.
+a_04 | sahte | normal | duz, merakli | Elin çok sıcak baba.
+a_05 | yusuf | normal | sefkatli | Telsizin nerede?
+a_06 | sahte | normal | duz | Düşürdüm. Bulamadım.
+a_07 | elif | telsiz | zayif, titreyerek | Baba? Baba neredesin? Pil bitiyor.
+a_08 | sahte | normal | fisilti | Cevap verme. O ben değilim.
+a_09 | yusuf | normal | gergin | Kimsin sen?
+a_10 | elif | telsiz | aglamakli | Benim baba, Elif. Karabaş da burada, yanımda.
+a_11 | yusuf | normal | sarsilmis | Kapatıyorum.
+a_12 | sahte | normal | duz | Eve gidelim baba. Köpek kaçtı, dönmez.
+a_13 | yusuf | normal | dusunceli | Karabaş'ın eski tasması. Üstündeki anahtar Hasan'ın odasının.
+a_14 | sahte | normal | duz, yavas | Seni bekliyordum.
+e_01 | sahte | normal | duz, rahatsiz | Sobayı yakma baba. Sıcak başımı ağrıtıyor.
+e_02 | yusuf | normal | endiseli | Buz gibisin kızım. Nasıl yakmayayım?
+e_03 | yusuf | normal | sefkatli | Burada otur. Kapıyı kimseye açma. Hemen döneceğim.
+e_04 | sahte | normal | duz, soguk | Hasan da öyle beklemişti.
+e_05 | yusuf | normal | irkilmis | Hasan'ı sana kim anlattı?
+e_06 | sahte | normal | duz, hafif gulumseyen | Sen anlattın ya baba.
+e_07 | elif | telsiz | cok zayif | Baba, ninem bana bir kaset göstermişti. Hasan amcamın yatağının altında.
+e_08 | elif | telsiz | cok zayif | Baban bir gün sorarsa ver demişti. Vermeyi unuttum. Kızma.
+e_09 | yusuf | normal | sarsilmis, fisilti | Bunu ancak Elif bilir. O zaman aşağıdaki kim?
+## BOLUM 4
+o_01 | yusuf | normal | huzunlu, alcak | Yatağı hâlâ yapılı.
+o_02 | yusuf | normal | huzunlu | Bu kaset. Üstünde benim adım yazıyor.
+o_03 | yusuf | normal | kararli | Teyp ninemin odasında.
+k3_01 | zehra | kaset | yasli, yorgun, sevgi dolu | Yusuf'um. Bunu dinliyorsan ben gitmişimdir.
+k3_02 | zehra | kaset | anlatarak | O gece Karabaş zincirini koparmıştı. Hasan peşinden çıktı, bana da söylemedi.
+k3_03 | zehra | kaset | anlatarak | Sonra kapı çaldı. Hasan'ın sesiydi. Sen koştun, elin sürgüdeydi.
+k3_04 | zehra | kaset | pisman | Ben seni tuttum. O değil dedim. Karakoncolos'tur dedim.
+k3_05 | zehra | kaset | sesi titreyerek | Nine aç, dedi. Karabaş'ı buldum, o da yanımda, dedi.
+k3_06 | zehra | kaset | fisilti | Sonra sustu.
+k3_07 | zehra | kaset | aglamakli | Sabah kapıyı açtım. Karabaş üstüne yatmış, onu ısıtmaya çalışıyordu.
+k3_08 | zehra | kaset | agir, kesin | O şey her sese girer, her yüze girer. Ama kendi adını ağzına alamaz. Kara diyemez, oğlum.
+k3_09 | zehra | kaset | kirik | Hasan, Karabaş demişti. Ben duydum. Duydum da anlamadım.
+k3_10 | zehra | kaset | aglamakli, sevgi dolu | Suç senin değildi. Senin elin sürgüdeydi. Kapıyı ben açtırmadım.
+s_01 | sahte | normal | duz, arkadan | Baba. O kadın kim?
+s_02 | yusuf | normal | irkilmis | Sen neden kalktın?
+s_03 | sahte | normal | duz, soguk | Ne dedi sana?
+s_04 | yusuf | normal | gergin, yavas | Köpeğimizin adı ne, Elif?
+s_05 | sahte | normal | duz, uzun durak | Üşüyorum baba. Sonra sorarsın.
+s_06 | yusuf | normal | gergin | Hiç. Hiçbir şey demedi.
+s_07 | sahte | normal | cok duz | Yalan söylüyorsun.
+s_08 | sahte | kapi | ciglik, uzaktan | Baba! Aşağıdayım! Yardım et!
+s_09 | yusuf | normal | gergin, fisilti | Yine sigorta. Kilere inmem lazım.
+## FINAL
+z_01 | sahte | normal | duz, sakin | Kapıyı kilitledin mi baba?
+z_02 | yusuf | normal | nefes nefese, supheli | Sen hep burada mıydın?
+z_03 | sahte | normal | duz | Seni bekledim.
+z_04 | elif | kapi | cok zayif, titreyerek | Baba... aç. Araba çok soğudu. Duramadım orada.
+z_05 | sahte | normal | fisilti, sert | Açma. O, dışarıdaki.
+z_06 | elif | kapi | aglamakli, zayif | Baba, ellerimi hissetmiyorum.
+z_07 | yusuf | normal | sarsilmis, alcak | Otuz üç yıl önce de buradaydım. Elim yine sürgüde.
+q1_s | yusuf | normal | gergin | Köpeğimizin adı ne?
+q1_i | sahte | normal | duz, sabirsiz | Ne önemi var baba? Köpek işte.
+q1_d | elif | kapi | zayif | Karabaş baba. Burada, yanımda.
+q2_s | yusuf | normal | gergin | Ninen sana ne derdi?
+q2_i | sahte | normal | duz | Güzel kızım derdi.
+q2_d | elif | kapi | zayif, aglamakli | Karagözüm derdi.
+q3_s | yusuf | normal | gergin | Dışarıda ne görüyorsun?
+q3_i | sahte | normal | duz | Dışarıda kimse yok baba.
+q3_d | elif | kapi | zayif | Hiçbir şey. Çok karanlık baba.
+q4_s | yusuf | normal | gergin | Annenin adı ne?
+q4_i | sahte | normal | duz | Meryem.
+q4_d | elif | kapi | zayif | Meryem.
+q5_s | yusuf | normal | sesi titreyerek | Beni seviyor musun?
+q5_i | sahte | normal | duz | Seviyorum baba.
+q5_d | elif | kapi | aglamakli | Seviyorum baba. Aç ne olur.
+u_01 | elif | normal | bitkin, aglamakli | Baba...
+u_02 | yusuf | normal | aglayarak | Buradayım. Açtım kızım. Bu sefer açtım.
+u_03 | sahte | normal | duz, uzaktan | Baba. Kimi aldın içeri?
+u_04 | elif | normal | nefes nefese | Baba, Karabaş yolu biliyor! Onu takip et!
+u_05 | yusuf | normal | nefes nefese | Sıkı tutun!
+g_01 | yaratik | normal | derin, cok sesli, yavas | Kimsin?
+g_02 | yaratik | normal | derin, cok sesli, yavas | Nereden gelirsin?
+g_03 | yaratik | normal | derin, cok sesli, yavas | Kucağındaki kim?
+g_04 | yaratik | normal | derin, uzun sessizlikten sonra | Geç.
+g_05 | yaratik | normal | derin, ofkeli | Yanlış.
+c_01 | yusuf | normal | kararli, sert | Yusuf Karaca.
+c_02 | yusuf | normal | kararli | Karaağaç'tan.
+c_03 | yusuf | normal | sefkatli, kararli | Karagözüm.
+c_04 | yusuf | normal | korkmus | Yusuf.
+c_05 | yusuf | normal | korkmus | Ninemin evinden.
+c_06 | yusuf | normal | korkmus | Kızım.
+u_06 | elif | normal | bitkin | Baba, bitti mi?
+u_07 | yusuf | normal | yorgun, huzurlu | Bitti Karagözüm. Sabah oldu.
+u_08 | hasan | telsiz | huzurlu, sicak | Yusuf... Karabaş'la ben de eve vardık.
+n_01 | elif | kapi | neredeyse duyulmaz | Baba...
+n_02 | sahte | normal | duz | Gitti.
+n_03 | sahte | normal | duz, sakin | Eve gidelim baba.
+n_04 | yusuf | normal | bitkin, bos | Karabaş'ı da alalım.
+n_05 | sahte | normal | duz, merakli | Kimi?

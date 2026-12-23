@@ -1,0 +1,12 @@
+# Yeniden uretim sirasi (venv: pillow numpy scipy requests opencv-python-headless)
+python -B dokular_indir.py
+python -B uretilen.py
+python -B gokyuzu.py
+python -B model_indir.py
+blender -b --factory-startup -P model_isle.py
+python -B dal_doku.py
+blender -b --factory-startup -P agac.py
+python -B prop_doku.py
+blender -b --factory-startup -P prop_yap.py
+python -B son.py          # ortak dokular + veri/modeller.json
+python -B kaynak_yaz.py

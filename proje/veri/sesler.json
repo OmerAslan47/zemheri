@@ -1,0 +1,1166 @@
+{
+ "adim_ahsap_1": {
+  "yol": "ses/efekt/adim_ahsap_1.ogg",
+  "saniye": 0.334,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_ahsap_2": {
+  "yol": "ses/efekt/adim_ahsap_2.ogg",
+  "saniye": 0.327,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_ahsap_3": {
+  "yol": "ses/efekt/adim_ahsap_3.ogg",
+  "saniye": 0.292,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_ahsap_4": {
+  "yol": "ses/efekt/adim_ahsap_4.ogg",
+  "saniye": 0.389,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_ahsap_5": {
+  "yol": "ses/efekt/adim_ahsap_5.ogg",
+  "saniye": 0.321,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_ahsap_6": {
+  "yol": "ses/efekt/adim_ahsap_6.ogg",
+  "saniye": 0.266,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_tas_1": {
+  "yol": "ses/efekt/adim_tas_1.ogg",
+  "saniye": 0.42,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_tas_2": {
+  "yol": "ses/efekt/adim_tas_2.ogg",
+  "saniye": 0.364,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_tas_3": {
+  "yol": "ses/efekt/adim_tas_3.ogg",
+  "saniye": 0.42,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_tas_4": {
+  "yol": "ses/efekt/adim_tas_4.ogg",
+  "saniye": 0.392,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_tas_5": {
+  "yol": "ses/efekt/adim_tas_5.ogg",
+  "saniye": 0.42,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_tas_6": {
+  "yol": "ses/efekt/adim_tas_6.ogg",
+  "saniye": 0.42,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_kar_1": {
+  "yol": "ses/efekt/adim_kar_1.ogg",
+  "saniye": 0.5,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "adim_kar_2": {
+  "yol": "ses/efekt/adim_kar_2.ogg",
+  "saniye": 0.482,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "adim_kar_3": {
+  "yol": "ses/efekt/adim_kar_3.ogg",
+  "saniye": 0.471,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "adim_kar_4": {
+  "yol": "ses/efekt/adim_kar_4.ogg",
+  "saniye": 0.5,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "adim_kar_5": {
+  "yol": "ses/efekt/adim_kar_5.ogg",
+  "saniye": 0.471,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "adim_kar_6": {
+  "yol": "ses/efekt/adim_kar_6.ogg",
+  "saniye": 0.471,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "adim_kar_7": {
+  "yol": "ses/efekt/adim_kar_7.ogg",
+  "saniye": 0.52,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "adim_kar_8": {
+  "yol": "ses/efekt/adim_kar_8.ogg",
+  "saniye": 0.491,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "adim_hali_1": {
+  "yol": "ses/efekt/adim_hali_1.ogg",
+  "saniye": 0.34,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_hali_2": {
+  "yol": "ses/efekt/adim_hali_2.ogg",
+  "saniye": 0.34,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_hali_3": {
+  "yol": "ses/efekt/adim_hali_3.ogg",
+  "saniye": 0.34,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_hali_4": {
+  "yol": "ses/efekt/adim_hali_4.ogg",
+  "saniye": 0.34,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_hali_5": {
+  "yol": "ses/efekt/adim_hali_5.ogg",
+  "saniye": 0.34,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_toprak_1": {
+  "yol": "ses/efekt/adim_toprak_1.ogg",
+  "saniye": 0.449,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_toprak_2": {
+  "yol": "ses/efekt/adim_toprak_2.ogg",
+  "saniye": 0.449,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_toprak_3": {
+  "yol": "ses/efekt/adim_toprak_3.ogg",
+  "saniye": 0.449,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_toprak_4": {
+  "yol": "ses/efekt/adim_toprak_4.ogg",
+  "saniye": 0.479,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "adim_toprak_5": {
+  "yol": "ses/efekt/adim_toprak_5.ogg",
+  "saniye": 0.449,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_ac_1": {
+  "yol": "ses/efekt/kapi_ac_1.ogg",
+  "saniye": 9.979,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_ac_2": {
+  "yol": "ses/efekt/kapi_ac_2.ogg",
+  "saniye": 6.247,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_ac_3": {
+  "yol": "ses/efekt/kapi_ac_3.ogg",
+  "saniye": 6.123,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_hizli_1": {
+  "yol": "ses/efekt/kapi_hizli_1.ogg",
+  "saniye": 2.183,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_hizli_2": {
+  "yol": "ses/efekt/kapi_hizli_2.ogg",
+  "saniye": 1.685,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_kapat_1": {
+  "yol": "ses/efekt/kapi_kapat_1.ogg",
+  "saniye": 0.571,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_kapat_2": {
+  "yol": "ses/efekt/kapi_kapat_2.ogg",
+  "saniye": 1.12,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_kapat_3": {
+  "yol": "ses/efekt/kapi_kapat_3.ogg",
+  "saniye": 2.103,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_carp_1": {
+  "yol": "ses/efekt/kapi_carp_1.ogg",
+  "saniye": 1.776,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kapi_carp_2": {
+  "yol": "ses/efekt/kapi_carp_2.ogg",
+  "saniye": 1.723,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kapi_kilitli_1": {
+  "yol": "ses/efekt/kapi_kilitli_1.ogg",
+  "saniye": 1.666,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_kilitli_2": {
+  "yol": "ses/efekt/kapi_kilitli_2.ogg",
+  "saniye": 1.931,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_vur_1": {
+  "yol": "ses/efekt/kapi_vur_1.ogg",
+  "saniye": 1.89,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kapi_vur_2": {
+  "yol": "ses/efekt/kapi_vur_2.ogg",
+  "saniye": 1.549,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kapi_vur_3": {
+  "yol": "ses/efekt/kapi_vur_3.ogg",
+  "saniye": 2.39,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kapi_yumruk_1": {
+  "yol": "ses/efekt/kapi_yumruk_1.ogg",
+  "saniye": 2.042,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kapi_yumruk_2": {
+  "yol": "ses/efekt/kapi_yumruk_2.ogg",
+  "saniye": 2.03,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kapi_yumruk_3": {
+  "yol": "ses/efekt/kapi_yumruk_3.ogg",
+  "saniye": 2.402,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kapi_yumruk_4": {
+  "yol": "ses/efekt/kapi_yumruk_4.ogg",
+  "saniye": 2.211,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "sise_kir_1": {
+  "yol": "ses/efekt/sise_kir_1.ogg",
+  "saniye": 1.198,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "sise_kir_2": {
+  "yol": "ses/efekt/sise_kir_2.ogg",
+  "saniye": 0.533,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "sise_kir_3": {
+  "yol": "ses/efekt/sise_kir_3.ogg",
+  "saniye": 1.271,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "tas_carp_1": {
+  "yol": "ses/efekt/tas_carp_1.ogg",
+  "saniye": 0.72,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "tas_carp_2": {
+  "yol": "ses/efekt/tas_carp_2.ogg",
+  "saniye": 0.8,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "tas_carp_3": {
+  "yol": "ses/efekt/tas_carp_3.ogg",
+  "saniye": 0.88,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "firlat_1": {
+  "yol": "ses/efekt/firlat_1.ogg",
+  "saniye": 0.643,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "firlat_2": {
+  "yol": "ses/efekt/firlat_2.ogg",
+  "saniye": 0.352,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "cam_titreme_1": {
+  "yol": "ses/efekt/cam_titreme_1.ogg",
+  "saniye": 2.331,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "cam_titreme_2": {
+  "yol": "ses/efekt/cam_titreme_2.ogg",
+  "saniye": 2.979,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "cam_titreme_3": {
+  "yol": "ses/efekt/cam_titreme_3.ogg",
+  "saniye": 2.856,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "merdiven_gicirti_1": {
+  "yol": "ses/efekt/merdiven_gicirti_1.ogg",
+  "saniye": 1.117,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "merdiven_gicirti_2": {
+  "yol": "ses/efekt/merdiven_gicirti_2.ogg",
+  "saniye": 1.213,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "merdiven_gicirti_3": {
+  "yol": "ses/efekt/merdiven_gicirti_3.ogg",
+  "saniye": 0.79,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "merdiven_gicirti_4": {
+  "yol": "ses/efekt/merdiven_gicirti_4.ogg",
+  "saniye": 0.547,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kumas_1": {
+  "yol": "ses/efekt/kumas_1.ogg",
+  "saniye": 0.322,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kumas_2": {
+  "yol": "ses/efekt/kumas_2.ogg",
+  "saniye": 0.561,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kumas_3": {
+  "yol": "ses/efekt/kumas_3.ogg",
+  "saniye": 0.455,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "dusme_1": {
+  "yol": "ses/efekt/dusme_1.ogg",
+  "saniye": 0.734,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "dusme_2": {
+  "yol": "ses/efekt/dusme_2.ogg",
+  "saniye": 1.092,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "engel_as_1": {
+  "yol": "ses/efekt/engel_as_1.ogg",
+  "saniye": 1.012,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "engel_as_2": {
+  "yol": "ses/efekt/engel_as_2.ogg",
+  "saniye": 1.06,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "oyuncu_irkilme_1": {
+  "yol": "ses/efekt/oyuncu_irkilme_1.ogg",
+  "saniye": 0.57,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "oyuncu_irkilme_2": {
+  "yol": "ses/efekt/oyuncu_irkilme_2.ogg",
+  "saniye": 0.597,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "oyuncu_irkilme_3": {
+  "yol": "ses/efekt/oyuncu_irkilme_3.ogg",
+  "saniye": 0.406,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "oyuncu_aci_1": {
+  "yol": "ses/efekt/oyuncu_aci_1.ogg",
+  "saniye": 0.293,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "oyuncu_aci_2": {
+  "yol": "ses/efekt/oyuncu_aci_2.ogg",
+  "saniye": 0.478,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "yaratik_adim_1": {
+  "yol": "ses/efekt/yaratik_adim_1.ogg",
+  "saniye": 0.613,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_adim_2": {
+  "yol": "ses/efekt/yaratik_adim_2.ogg",
+  "saniye": 0.682,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_adim_3": {
+  "yol": "ses/efekt/yaratik_adim_3.ogg",
+  "saniye": 0.565,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_adim_4": {
+  "yol": "ses/efekt/yaratik_adim_4.ogg",
+  "saniye": 0.571,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_adim_5": {
+  "yol": "ses/efekt/yaratik_adim_5.ogg",
+  "saniye": 0.671,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_adim_6": {
+  "yol": "ses/efekt/yaratik_adim_6.ogg",
+  "saniye": 0.606,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_hirilti_1": {
+  "yol": "ses/efekt/yaratik_hirilti_1.ogg",
+  "saniye": 3.457,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_hirilti_2": {
+  "yol": "ses/efekt/yaratik_hirilti_2.ogg",
+  "saniye": 3.072,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_hirilti_3": {
+  "yol": "ses/efekt/yaratik_hirilti_3.ogg",
+  "saniye": 3.951,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_hirilti_4": {
+  "yol": "ses/efekt/yaratik_hirilti_4.ogg",
+  "saniye": 2.563,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_ciglik_1": {
+  "yol": "ses/efekt/yaratik_ciglik_1.ogg",
+  "saniye": 3.3,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_ciglik_2": {
+  "yol": "ses/efekt/yaratik_ciglik_2.ogg",
+  "saniye": 3.7,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_ciglik_3": {
+  "yol": "ses/efekt/yaratik_ciglik_3.ogg",
+  "saniye": 4.0,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_merak_1": {
+  "yol": "ses/efekt/yaratik_merak_1.ogg",
+  "saniye": 2.0,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_merak_2": {
+  "yol": "ses/efekt/yaratik_merak_2.ogg",
+  "saniye": 2.234,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_merak_3": {
+  "yol": "ses/efekt/yaratik_merak_3.ogg",
+  "saniye": 2.35,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_kemik_1": {
+  "yol": "ses/efekt/yaratik_kemik_1.ogg",
+  "saniye": 1.067,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_kemik_2": {
+  "yol": "ses/efekt/yaratik_kemik_2.ogg",
+  "saniye": 1.671,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_kemik_3": {
+  "yol": "ses/efekt/yaratik_kemik_3.ogg",
+  "saniye": 1.167,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_kemik_4": {
+  "yol": "ses/efekt/yaratik_kemik_4.ogg",
+  "saniye": 1.791,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_kemik_5": {
+  "yol": "ses/efekt/yaratik_kemik_5.ogg",
+  "saniye": 1.363,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "yaratik_fisilti_1": {
+  "yol": "ses/efekt/yaratik_fisilti_1.ogg",
+  "saniye": 4.1,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "yaratik_fisilti_2": {
+  "yol": "ses/efekt/yaratik_fisilti_2.ogg",
+  "saniye": 3.5,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "yaratik_fisilti_3": {
+  "yol": "ses/efekt/yaratik_fisilti_3.ogg",
+  "saniye": 4.7,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "yaratik_fisilti_4": {
+  "yol": "ses/efekt/yaratik_fisilti_4.ogg",
+  "saniye": 3.1,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_havla_1": {
+  "yol": "ses/efekt/kopek_havla_1.ogg",
+  "saniye": 0.592,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_havla_2": {
+  "yol": "ses/efekt/kopek_havla_2.ogg",
+  "saniye": 1.292,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_havla_3": {
+  "yol": "ses/efekt/kopek_havla_3.ogg",
+  "saniye": 1.55,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_havla_4": {
+  "yol": "ses/efekt/kopek_havla_4.ogg",
+  "saniye": 0.914,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_havla_5": {
+  "yol": "ses/efekt/kopek_havla_5.ogg",
+  "saniye": 1.192,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_uzak_1": {
+  "yol": "ses/efekt/kopek_uzak_1.ogg",
+  "saniye": 3.754,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_uzak_2": {
+  "yol": "ses/efekt/kopek_uzak_2.ogg",
+  "saniye": 4.447,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_uzak_3": {
+  "yol": "ses/efekt/kopek_uzak_3.ogg",
+  "saniye": 8.997,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_inle_1": {
+  "yol": "ses/efekt/kopek_inle_1.ogg",
+  "saniye": 1.074,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_inle_2": {
+  "yol": "ses/efekt/kopek_inle_2.ogg",
+  "saniye": 1.127,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_inle_3": {
+  "yol": "ses/efekt/kopek_inle_3.ogg",
+  "saniye": 1.249,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_hirla_1": {
+  "yol": "ses/efekt/kopek_hirla_1.ogg",
+  "saniye": 2.542,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kopek_hirla_2": {
+  "yol": "ses/efekt/kopek_hirla_2.ogg",
+  "saniye": 2.779,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kapi_kirilma": {
+  "yol": "ses/efekt/kapi_kirilma.ogg",
+  "saniye": 4.0,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kilit_ac": {
+  "yol": "ses/efekt/kilit_ac.ogg",
+  "saniye": 2.291,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "surgu_cek": {
+  "yol": "ses/efekt/surgu_cek.ogg",
+  "saniye": 1.501,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "surgu_it": {
+  "yol": "ses/efekt/surgu_it.ogg",
+  "saniye": 1.244,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "dolap_ac": {
+  "yol": "ses/efekt/dolap_ac.ogg",
+  "saniye": 1.787,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "dolap_kapat": {
+  "yol": "ses/efekt/dolap_kapat.ogg",
+  "saniye": 0.578,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "cekmece_ac": {
+  "yol": "ses/efekt/cekmece_ac.ogg",
+  "saniye": 0.94,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "cekmece_kapat": {
+  "yol": "ses/efekt/cekmece_kapat.ogg",
+  "saniye": 1.045,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "sandik_ac": {
+  "yol": "ses/efekt/sandik_ac.ogg",
+  "saniye": 2.291,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "sifre_tik": {
+  "yol": "ses/efekt/sifre_tik.ogg",
+  "saniye": 0.09,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "sifre_acildi": {
+  "yol": "ses/efekt/sifre_acildi.ogg",
+  "saniye": 1.492,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "anahtar_al": {
+  "yol": "ses/efekt/anahtar_al.ogg",
+  "saniye": 0.909,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kagit_al": {
+  "yol": "ses/efekt/kagit_al.ogg",
+  "saniye": 0.561,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "nesne_al": {
+  "yol": "ses/efekt/nesne_al.ogg",
+  "saniye": 0.531,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kaset_tak": {
+  "yol": "ses/efekt/kaset_tak.ogg",
+  "saniye": 1.121,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kaset_tus": {
+  "yol": "ses/efekt/kaset_tus.ogg",
+  "saniye": 0.393,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kaset_vizilti_loop": {
+  "yol": "ses/efekt/kaset_vizilti_loop.ogg",
+  "saniye": 8.0,
+  "loop": true,
+  "kaynak": "sentez"
+ },
+ "fener_ac": {
+  "yol": "ses/efekt/fener_ac.ogg",
+  "saniye": 0.172,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "fener_kapat": {
+  "yol": "ses/efekt/fener_kapat.ogg",
+  "saniye": 0.189,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "sigorta_tak": {
+  "yol": "ses/efekt/sigorta_tak.ogg",
+  "saniye": 1.834,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "salter": {
+  "yol": "ses/efekt/salter.ogg",
+  "saniye": 2.374,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "elektrik_kivilcim": {
+  "yol": "ses/efekt/elektrik_kivilcim.ogg",
+  "saniye": 1.2,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "ampul_patla": {
+  "yol": "ses/efekt/ampul_patla.ogg",
+  "saniye": 1.252,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "ampul_vizilti_loop": {
+  "yol": "ses/efekt/ampul_vizilti_loop.ogg",
+  "saniye": 6.0,
+  "loop": true,
+  "kaynak": "sentez"
+ },
+ "telsiz_ac": {
+  "yol": "ses/efekt/telsiz_ac.ogg",
+  "saniye": 0.253,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "telsiz_kapat": {
+  "yol": "ses/efekt/telsiz_kapat.ogg",
+  "saniye": 0.31,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "telsiz_cizirti_loop": {
+  "yol": "ses/efekt/telsiz_cizirti_loop.ogg",
+  "saniye": 12.0,
+  "loop": true,
+  "kaynak": "sentez"
+ },
+ "araba_kapi_ac": {
+  "yol": "ses/efekt/araba_kapi_ac.ogg",
+  "saniye": 1.212,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "araba_kapi_kapat": {
+  "yol": "ses/efekt/araba_kapi_kapat.ogg",
+  "saniye": 0.412,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "motor_calis": {
+  "yol": "ses/efekt/motor_calis.ogg",
+  "saniye": 5.195,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "motor_loop": {
+  "yol": "ses/efekt/motor_loop.ogg",
+  "saniye": 6.5,
+  "loop": true,
+  "kaynak": "kayit"
+ },
+ "araba_ici_loop": {
+  "yol": "ses/efekt/araba_ici_loop.ogg",
+  "saniye": 20.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "cam_kirilma": {
+  "yol": "ses/efekt/cam_kirilma.ogg",
+  "saniye": 2.13,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "oyuncu_nefes_yorgun_loop": {
+  "yol": "ses/efekt/oyuncu_nefes_yorgun_loop.ogg",
+  "saniye": 7.504,
+  "loop": true,
+  "kaynak": "kayit"
+ },
+ "oyuncu_nefes_korku_loop": {
+  "yol": "ses/efekt/oyuncu_nefes_korku_loop.ogg",
+  "saniye": 10.005,
+  "loop": true,
+  "kaynak": "kayit"
+ },
+ "oyuncu_nefes_tut": {
+  "yol": "ses/efekt/oyuncu_nefes_tut.ogg",
+  "saniye": 0.899,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "oyuncu_nefes_birak": {
+  "yol": "ses/efekt/oyuncu_nefes_birak.ogg",
+  "saniye": 2.543,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kalp_yavas_loop": {
+  "yol": "ses/efekt/kalp_yavas_loop.ogg",
+  "saniye": 7.5,
+  "loop": true,
+  "kaynak": "sentez"
+ },
+ "kalp_hizli_loop": {
+  "yol": "ses/efekt/kalp_hizli_loop.ogg",
+  "saniye": 7.619,
+  "loop": true,
+  "kaynak": "sentez"
+ },
+ "yaratik_nefes_loop": {
+  "yol": "ses/efekt/yaratik_nefes_loop.ogg",
+  "saniye": 16.371,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "yaratik_yakala": {
+  "yol": "ses/efekt/yaratik_yakala.ogg",
+  "saniye": 3.3,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "ruzgar_dis_loop": {
+  "yol": "ses/ortam/ruzgar_dis_loop.ogg",
+  "saniye": 75.0,
+  "loop": true,
+  "kaynak": "sentez"
+ },
+ "firtina_agir_loop": {
+  "yol": "ses/ortam/firtina_agir_loop.ogg",
+  "saniye": 80.0,
+  "loop": true,
+  "kaynak": "sentez"
+ },
+ "ruzgar_ic_loop": {
+  "yol": "ses/ortam/ruzgar_ic_loop.ogg",
+  "saniye": 84.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "soba_loop": {
+  "yol": "ses/ortam/soba_loop.ogg",
+  "saniye": 62.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "kiler_loop": {
+  "yol": "ses/ortam/kiler_loop.ogg",
+  "saniye": 66.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "tunel_loop": {
+  "yol": "ses/ortam/tunel_loop.ogg",
+  "saniye": 72.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "ahir_loop": {
+  "yol": "ses/ortam/ahir_loop.ogg",
+  "saniye": 70.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "orman_gece_loop": {
+  "yol": "ses/ortam/orman_gece_loop.ogg",
+  "saniye": 88.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "ev_gicirti_1": {
+  "yol": "ses/ortam/ev_gicirti_1.ogg",
+  "saniye": 0.991,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "ev_gicirti_2": {
+  "yol": "ses/ortam/ev_gicirti_2.ogg",
+  "saniye": 1.192,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "ev_gicirti_3": {
+  "yol": "ses/ortam/ev_gicirti_3.ogg",
+  "saniye": 4.346,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "ev_gicirti_4": {
+  "yol": "ses/ortam/ev_gicirti_4.ogg",
+  "saniye": 1.968,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "ev_gicirti_5": {
+  "yol": "ses/ortam/ev_gicirti_5.ogg",
+  "saniye": 2.809,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "ev_gicirti_6": {
+  "yol": "ses/ortam/ev_gicirti_6.ogg",
+  "saniye": 3.981,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "ev_gicirti_7": {
+  "yol": "ses/ortam/ev_gicirti_7.ogg",
+  "saniye": 3.138,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "ev_gicirti_8": {
+  "yol": "ses/ortam/ev_gicirti_8.ogg",
+  "saniye": 5.248,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "ust_kat_adim_1": {
+  "yol": "ses/ortam/ust_kat_adim_1.ogg",
+  "saniye": 3.663,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "ust_kat_adim_2": {
+  "yol": "ses/ortam/ust_kat_adim_2.ogg",
+  "saniye": 5.524,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "ust_kat_adim_3": {
+  "yol": "ses/ortam/ust_kat_adim_3.ogg",
+  "saniye": 4.482,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "ust_kat_adim_4": {
+  "yol": "ses/ortam/ust_kat_adim_4.ogg",
+  "saniye": 4.338,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "uzak_ugultu_1": {
+  "yol": "ses/ortam/uzak_ugultu_1.ogg",
+  "saniye": 12.5,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "uzak_ugultu_2": {
+  "yol": "ses/ortam/uzak_ugultu_2.ogg",
+  "saniye": 14.5,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "uzak_ugultu_3": {
+  "yol": "ses/ortam/uzak_ugultu_3.ogg",
+  "saniye": 11.5,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "ana_tema_loop": {
+  "yol": "ses/muzik/ana_tema_loop.ogg",
+  "saniye": 90.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "gerilim_1_loop": {
+  "yol": "ses/muzik/gerilim_1_loop.ogg",
+  "saniye": 64.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "gerilim_2_loop": {
+  "yol": "ses/muzik/gerilim_2_loop.ogg",
+  "saniye": 64.0,
+  "loop": true,
+  "kaynak": "kayit"
+ },
+ "kovalama_loop": {
+  "yol": "ses/muzik/kovalama_loop.ogg",
+  "saniye": 60.0,
+  "loop": true,
+  "kaynak": "kayit"
+ },
+ "itiraf": {
+  "yol": "ses/muzik/itiraf.ogg",
+  "saniye": 102.0,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "esik_loop": {
+  "yol": "ses/muzik/esik_loop.ogg",
+  "saniye": 64.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "sabah": {
+  "yol": "ses/muzik/sabah.ogg",
+  "saniye": 92.0,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "zemheri_sonu": {
+  "yol": "ses/muzik/zemheri_sonu.ogg",
+  "saniye": 62.0,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "radyo_turku_loop": {
+  "yol": "ses/muzik/radyo_turku_loop.ogg",
+  "saniye": 50.0,
+  "loop": true,
+  "kaynak": "karisik"
+ },
+ "sting_1": {
+  "yol": "ses/muzik/sting_1.ogg",
+  "saniye": 3.6,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "sting_2": {
+  "yol": "ses/muzik/sting_2.ogg",
+  "saniye": 4.5,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "sting_3": {
+  "yol": "ses/muzik/sting_3.ogg",
+  "saniye": 3.8,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "sting_4": {
+  "yol": "ses/muzik/sting_4.ogg",
+  "saniye": 2.6,
+  "loop": false,
+  "kaynak": "kayit"
+ },
+ "kesif_1": {
+  "yol": "ses/muzik/kesif_1.ogg",
+  "saniye": 5.0,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "kesif_2": {
+  "yol": "ses/muzik/kesif_2.ogg",
+  "saniye": 5.5,
+  "loop": false,
+  "kaynak": "karisik"
+ },
+ "tus": {
+  "yol": "ses/efekt/tus.ogg",
+  "saniye": 0.06,
+  "loop": false,
+  "kaynak": "sentez"
+ }
+}

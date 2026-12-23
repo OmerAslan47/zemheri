@@ -1,0 +1,71 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="ZEMHERI"
+config/description="Hikayeli korku-gerilim"
+config/version="1.0"
+config/icon="res://ikon.png"
+run/main_scene="res://sahne/ana.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Zemheri"
+config/features=PackedStringArray("4.8", "Forward Plus")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+Ayar="*res://betik/ayar.gd"
+Ses="*res://betik/ses.gd"
+Oyun="*res://betik/oyun.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=3
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+
+[importer_defaults]
+
+texture={
+"compress/mode": 2,
+"compress/high_quality": false,
+"mipmaps/generate": true,
+"detect_3d/compress_to": 0
+}
+
+[layer_names]
+
+3d_physics/layer_1="dunya"
+3d_physics/layer_2="oyuncu"
+3d_physics/layer_3="yaratik"
+3d_physics/layer_4="etkilesim"
+3d_physics/layer_5="kapi"
+3d_physics/layer_6="nesne"
+
+[physics]
+
+common/physics_ticks_per_second=60
+common/physics_interpolation=true
+3d/physics_engine="Jolt Physics"
+
+[navigation]
+
+3d/warnings/navmesh_edge_merge_errors=false
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+textures/default_filters/anisotropic_filtering_level=3
+anti_aliasing/quality/use_debanding=true
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/positional_shadow/atlas_size=4096
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=3
+environment/volumetric_fog/volume_size=80
+environment/volumetric_fog/volume_depth=80
+environment/ssao/quality=2
+environment/ssil/quality=1

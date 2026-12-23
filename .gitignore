@@ -1,0 +1,10 @@
+# Oyunun hazır sürümü "Releases" sayfasında (git için çok büyük)
+*.exe
+.godot/
+__pycache__/
+*.pyc
+# yapım sırasındaki iç notlar
+tasarim/ajan_*.json
+tasarim/inceleme_*
+tasarim/DEVIR.md
+tasarim/DURUM.md

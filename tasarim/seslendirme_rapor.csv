@@ -1,0 +1,161 @@
+﻿id,seconds,similarity,median_pitch,attempts,speaker_sim,lufs,peak,karakter,chosen,transcript
+p01,3.428,1.0,314,3,0.573,-20.0,0.458,elif,2,"Baba, baba duyuyor musun?"
+p02,4.196,1.0,124,3,0.579,-20.0,0.466,yusuf,2,Duyuyorum kızım. Zinciri takıyorum. On dakikaya yanındayım.
+p03,3.378,1.0,289,3,0.704,-20.0,0.693,elif,1,"Karabaş kapıya havlıyor, susmuyor."
+p04,3.697,1.0,124,3,0.69,-20.0,0.626,yusuf,0,"Fırtınadandır. Sobanın yanından ayrılma, tamam mı?"
+p05,0.883,1.0,264,5,0.598,-20.0,0.549,elif,2,Tamam.
+p06,3.637,1.0,309,3,0.725,-20.0,0.8,elif,0,Baba kapıyı niye çalıyorsun? Anahtarın var ya.
+p07,2.505,1.0,151,4,0.526,-20.1,0.649,yusuf,3,"Ne kapısı Elif, ben arabadayım."
+p08,3.537,1.0,326,3,0.787,-20.0,0.691,elif,0,"Ama kapıdasın, bana sesleniyorsun."
+p09,3.328,1.0,157,3,0.518,-20.0,0.769,yusuf,2,"Elif, beni iyi dinle. O kapıyı sakın açma."
+p10,1.996,1.0,0,3,0.679,-26.2,0.343,elif,0,Senin sesinle konuşuyor baba.
+p11,1.821,1.0,193,10,0.182,-16.0,0.926,yusuf,7,Elif! Elif!
+p12,2.435,1.0,154,6,0.486,-20.0,0.566,yusuf,3,Geliyorum kızım.  Dayan.
+p13,2.4,1.0,115,7,0.424,-20.1,0.683,yusuf,1,"Işıklar, ışıklar söndü."
+b1_01,1.677,1.0,151,9,0.41,-20.0,0.721,yusuf,7,Kapı açık. Elif.
+b1_02,2.575,1.0,186,3,0.447,-16.0,0.879,yusuf,1,Elif! Neredesin kızım?
+b1_03,3.552,1.0,193,5,0.598,-23.1,0.486,yusuf,4,"Çayı hala sıcak, uzağa gitmiş olamaz."
+b1_04,2.909,1.0,125,3,0.52,-20.1,0.566,yusuf,0,Bunu bugün çizmiş.  Kapının yanındaki kim?
+b1_05,3.991,0.988,0,3,0.387,-26.1,0.541,yusuf,1,"Bayak izleri çıplak, içeri giriyor ama çıkan yok."
+b1_06,4.535,1.0,0,3,0.779,-26.1,0.418,elif,0,Baba sesini duyuyorum ama hangisi sensin bilmiyorum.
+b1_07,2.734,1.0,134,3,0.414,-20.1,0.526,yusuf,1,"Elif, çok şükür. Neredesin?"
+b1_08,2.101,0.952,0,23,0.715,-26.0,0.462,elif,1,"Söyleyemem, o da dinniyor."
+b1_09,4.64,1.0,129,3,0.629,-20.1,0.826,yusuf,1,"Akıllı kızım benim. Tamam, söyleme. Sıcak mı orası?"
+b1_10,6.401,1.0,0,3,0.822,-26.1,0.631,elif,0,"Hayır, camlar buz tuttu dışarıyı göremiyorum ama burası senin gibi kokuyor."
+b1_11,2.699,1.0,108,3,0.57,-20.1,0.872,yusuf,2,"Sakın kıpırdama, seni bulacağım."
+b1_12,2.674,1.0,149,3,0.638,-20.1,0.664,yusuf,1,"Sigorta atmış, panokilerde."
+b1_13,4.031,1.0,150,3,0.673,-20.0,0.509,yusuf,2,"Kiler kilitli, ninem anahtarı hep mutfakta asardı."
+b1_14,4.236,1.0,140,3,0.646,-20.1,0.653,yusuf,1,"Sigorta yanmış. Yedeği buralarda, raflardadır."
+b1_15,2.096,1.0,103,3,0.504,-20.1,0.846,yusuf,1,"Tamam, ışık geldi."
+b1_16,3.263,1.0,166,3,0.718,-19.8,0.499,yaratik_yusuf,2,"Elif, kızım, ahırdayım, yanıma gel."
+b1_17,2.704,1.0,0,3,0.405,-26.2,0.432,yusuf,2,Bu benim sesim ama ben konuşmadım.
+b1_18,2.654,1.0,141,3,0.584,-16.0,0.895,yusuf,0,"Elif, o ben değilim. Sakın gitme."
+b1_19,2.425,1.0,347,3,0.598,-20.0,0.63,elif,1,"Baba, iki tane sen var."
+b1_20,1.347,1.0,0,3,0.164,-26.3,0.483,yusuf,1,Yukarıda biri var.
+b1_21,2.949,1.0,124,3,0.569,-20.1,0.569,yusuf,2,"Hasan'ın odası, 33 yıldır kilitli."
+b2_01,3.517,1.0,116,3,0.735,-20.0,0.658,yusuf,2,"Arka kapı kilitli, Ahır'ın anahtarı ninemin sandığındadır."
+b2_02,7.438,0.988,147,3,0.65,-20.0,0.634,yusuf,1,Şifreli kilit. Dört tane. Ninem rakam aklında tutamazdı. Mutlaka gözünün önünde duran bir şeydir.
+b2_03,2.599,1.0,0,3,0.166,-26.2,0.495,yusuf,2,Gitti. Galiba Gitti.
+b2_04,4.874,1.0,124,3,0.673,-20.1,0.681,yusuf,1,Bu saat ben çocukken de 3'ü 20 geçiyordu.  Ninem hiç kurdurmazdı.
+b2_05,2.759,1.0,156,3,0.588,-20.0,0.6,yusuf,0,Üçü yirmi geçe.  Tabii ya.
+b2_06,3.936,1.0,108,3,0.635,-20.1,0.883,yusuf,1,Hasan'la ben o kıştan birkaç ay önce.
+b2_07,4.201,1.0,394,3,0.689,-20.0,0.669,elif,2,Baba çok üşüyorum. Ahırdaki sensen geleyim mi?
+b2_08,2.34,1.0,263,5,0.428,-16.0,0.89,yusuf,3,"Hayır, Elif hayır! Ahıra gitme!"
+b2_09,1.841,1.0,127,3,0.522,-19.7,0.893,yusuf,0,Duymadı. Ahıra gidiyor.
+b2_10,1.577,1.0,0,3,0.331,-26.1,0.36,yusuf,0,Saklanmam lazım.
+b2_11,2.929,1.0,0,3,0.162,-26.1,0.537,yusuf,2,"İçeride, evin içinde."
+k1_01,8.726,1.0,228,3,0.659,-20.0,0.764,nermin,0,"14 Ağustos 1978  Kara Ağaç Köyü, Kaynak Kişi, Zehra Karaca  Buyurun teyzeciğim."
+k1_02,4.864,1.0,194,3,0.777,-20.0,0.889,zehra,1,Zemheri girdi mi? Gece adını çağırana kapı açılmaz kızım.
+k1_03,1.105,1.0,253,9,0.317,-20.0,0.766,nermin,8,Neden?
+k1_04,6.491,1.0,228,3,0.854,-20.0,0.612,zehra,2,"Sesi tanıdık gelir. Anan olur, kardeşin olur. En çok kimi özlediysen o olur."
+k1_05,2.086,0.964,292,31,0.493,-20.0,0.655,nermin,23,Karakoncalos mu diyorsunuz buna?
+k1_06,2.345,1.0,227,3,0.655,-20.0,0.691,zehra,1,"Adını içeride söyle, dışarıda söyleme."
+k1_07,2.14,1.0,248,3,0.537,-20.0,0.663,nermin,1,Peki karşınıza çıkarsa ne yapılır?
+k1_08,9.175,1.0,263,3,0.738,-20.0,0.516,zehra,2,"Sorar kimsin der, nereden gelirsin der.  Cevabının içinde kara lafı geçecek.  Geçti mi durur."
+k1_09,2.829,1.0,215,3,0.715,-23.0,0.408,zehra,2,Geçmedi mi sabah seni karın altında bulurlar.
+h_01,2.121,1.0,263,3,0.48,-23.1,0.676,hasan,0,"Yusuf, Yusuf, aç kapıyı."
+h_02,3.088,1.0,241,3,0.675,-20.0,0.668,hasan,0,Çok üşüdüm Yusuf. Ellerimi hissetmiyorum.
+h_03,3.707,1.0,0,3,0.356,-26.3,0.545,yusuf,0,Hasan! Sen öldün. 33 yıl oldu.
+h_04,1.265,1.0,228,9,0.559,-20.0,0.523,hasan,7,O gece de açmadın.
+h_05,2.904,1.0,124,9,0.497,-20.0,0.556,yusuf,7,"Hayır, hayır, bu o değil."
+k2_01,4.236,1.0,240,3,0.595,-20.0,0.648,nermin,1,"İkinci kaset, Zehra teyze, siz hiç karşılaştınız mı?"
+k2_02,2.594,1.0,157,3,0.699,-20.0,0.645,zehra,2,61'in zem herisinde kapıma geldi.
+k2_03,1.851,1.0,271,4,0.492,-22.9,0.399,nermin,3,O olduğunu nasıl anladınız?
+k2_04,4.61,1.0,236,3,0.752,-19.8,0.494,zehra,0,Anlamadım. Anlamanın bir yolu varmış. Ben o gece bilmiyordum.
+k2_05,0.873,1.0,157,5,0.472,-20.0,0.482,nermin,1,Ne yolu?
+k2_06,1.642,1.0,169,3,0.65,-20.0,0.76,zehra,2,Kapat kızım şunu kapat.
+f_01,2.505,1.0,440,3,0.691,-16.0,0.747,meryem,1,Yusuf buradayım bu tarafa.
+f_02,1.57,1.0,299,3,0.625,-16.0,0.707,hasan,2,Yusuf yolu bulamıyorum.
+f_03,3.867,1.0,144,3,0.61,-20.1,0.674,yusuf,1,Dinleme. Hiçbirini dinleme. Fenerleri takip et.
+f_04,1.093,1.0,156,15,0.402,-16.1,0.806,yaratik_yusuf,13,Yusuf
+a_01,2.919,1.0,132,7,0.429,-20.0,0.606,yusuf,5,"Elif, kızım, benim."
+a_02,0.754,1.0,381,5,0.524,-20.0,0.532,sahte,2,Baba
+a_03,2.904,1.0,165,3,0.484,-20.1,0.772,yusuf,1,Buldum seni. Geçti kızım. Geçti.
+a_04,1.587,1.0,353,4,0.724,-20.0,0.733,sahte,1,Elin çok sıcak baba.
+a_05,1.557,1.0,118,3,0.464,-20.1,0.601,yusuf,2,Telsizin nerede?
+a_06,1.731,1.0,237,4,0.677,-20.0,0.588,sahte,2,"Düşürdüm, bulamadım."
+a_07,3.702,1.0,399,3,0.689,-23.0,0.407,elif,2,Baba. Baba neredesin? Pil bitiyor.
+a_08,2.894,1.0,0,4,0.704,-26.1,0.368,sahte,2,"Cevap verme, o ben değilim."
+a_09,0.903,1.0,168,5,0.339,-20.1,0.467,yusuf,2,Kim Sin Sen
+a_10,4.301,1.0,311,3,0.778,-20.0,0.623,elif,1,"Benim baba Elif. Karabaş da burada, yanımda."
+a_11,1.332,1.0,149,5,0.631,-20.1,0.438,yusuf,2,Kapatıyorum.
+a_12,4.031,1.0,239,4,0.773,-20.0,0.637,sahte,3,"Eve gidelim baba, köpek kaçtı, dönmez."
+a_13,4.271,1.0,129,3,0.512,-20.1,0.614,yusuf,2,"Karabaş'ın eski tasması, üstündeki anahtar Hasan'ın odasının."
+a_14,1.312,1.0,298,4,0.671,-19.9,0.593,sahte,1,Seni bekliyordum.
+e_01,3.567,1.0,304,4,0.778,-20.0,0.674,sahte,2,"Sobayı yakma baba, sıcak başımı ağrıtıyor."
+e_02,2.5,1.0,120,5,0.448,-20.1,0.515,yusuf,2,Buz gibisin kızım. Nasıl yakmayayım?
+e_03,3.557,1.0,135,3,0.635,-20.0,0.86,yusuf,2,Burada otur. Kapıyı kimseye açma. Hemen döneceğim.
+e_04,1.921,1.0,330,4,0.738,-20.0,0.72,sahte,0,Hasan da öyle beklemişti.
+e_05,1.537,1.0,191,3,0.629,-20.1,0.492,yusuf,1,Hasan'ı sana kim anlattı?
+e_06,1.791,1.0,228,4,0.66,-20.0,0.581,sahte,3,Sen anlattın ya baba.
+e_07,6.037,1.0,302,3,0.816,-23.0,0.47,elif,1,"Baba, ninem bana bir kaset göstermişti. Hasan amcamın yatağının altında."
+e_08,5.064,1.0,301,13,0.829,-23.0,0.521,elif,12,Baban bir gün sorarsa ver demişti.  Vermeyi unuttum.  Kızma.
+e_09,4.216,1.0,0,3,0.417,-26.3,0.549,yusuf,0,Bunu ancak Elif bilir. O zaman aşağıdaki kim?
+o_01,1.682,1.0,0,3,0.551,-20.1,0.53,yusuf,1,Yatağı hala yapılı.
+o_02,3.143,1.0,149,3,0.553,-20.1,0.471,yusuf,1,Bu kaset üstünde benim adım yazıyor.
+o_03,1.427,1.0,152,13,0.449,-20.0,0.468,yusuf,10,Teyp ninemin odasında.
+k3_01,3.233,1.0,240,3,0.789,-19.9,0.531,zehra,0,Yusuf'um.  Bunu dinliyorsan ben gitmişimdir.
+k3_02,5.922,1.0,208,3,0.798,-19.9,0.724,zehra,0,"O gece Karabaş zincirini koparmıştı.  Hasan peşinden çıktı, bana da söylemedi."
+k3_03,5.52,1.0,168,3,0.777,-20.0,0.644,zehra,1,Sonra kapı çaldı. Hasan'ın sesiydi. Sen koştun. Elin sürgüdeydi.
+k3_04,4.999,0.977,243,11,0.77,-19.9,0.702,zehra,7,Ben seni tuttum. O değil dedim. Karakonjolos'tur dedim.
+k3_05,4.455,1.0,220,7,0.835,-20.0,0.575,zehra,5,Nine aç dedi.  Karabaşı buldum. O da yanımda.  Dedi.
+k3_06,2.599,1.0,0,5,0.621,-26.1,0.412,zehra,0,Sonra sustu.
+k3_07,4.839,1.0,232,3,0.802,-20.0,0.735,zehra,2,Sabah kapıyı açtım. Karabaş üstüne yatmış onu ısıtmaya çalışıyordu.
+k3_08,7.104,0.986,248,3,0.82,-20.0,0.844,zehra,0,"O şey her sese girer, her yüze girer ama kendi adını ağzını alamaz.  Kara diyemez oğlum."
+k3_09,3.84,1.0,177,3,0.762,-19.8,0.733,zehra,2,Hasan Karabaş demişti. Ben duydum. Duydum da anlamadım.
+k3_10,5.251,1.0,230,3,0.827,-20.0,0.732,zehra,0,Suç senin değildi. Senin elin sürgüdeydi. Kapıyı ben açtırmadım.
+s_01,2.092,1.0,251,4,0.723,-20.0,0.86,sahte,2,"Baba, o kadın kim?"
+s_02,1.382,1.0,162,3,0.685,-20.0,0.599,yusuf,2,Sen neden kalktın?
+s_03,1.133,1.0,291,5,0.68,-20.0,0.496,sahte,1,Ne dedi sana?
+s_04,1.352,1.0,186,5,0.608,-20.0,0.668,yusuf,3,Köpeğimizin adı ne Elif?
+s_05,2.798,1.0,283,4,0.711,-20.0,0.595,sahte,3,Üşüyorum baba. Sonra sorarsın.
+s_06,2.021,1.0,141,5,0.463,-20.1,0.581,yusuf,4,"Hiç, hiçbir şey demedi."
+s_07,1.542,1.0,257,4,0.628,-20.0,0.519,sahte,2,Yalan söylüyorsun.
+s_08,2.754,1.0,453,4,0.693,-16.0,0.898,sahte,3,"Baba, aşağıdayım. Yardım et."
+s_09,2.789,1.0,0,3,0.576,-26.3,0.303,yusuf,0,Yine sigorta.  Kilere inmem lazım.
+z_01,2.136,1.0,317,4,0.739,-20.0,0.84,sahte,2,Kapıyı kilitledin mi baba?
+z_02,1.477,1.0,138,3,0.585,-20.0,0.528,yusuf,0,Sen hep burada mıydın?
+z_03,1.354,1.0,214,5,0.58,-20.0,0.497,sahte,2,Seni bekledim.
+z_04,3.882,1.0,295,3,0.72,-23.0,0.631,elif,1,Baba aç! Araba çok soğudu duramadım orada.
+z_05,2.25,1.0,0,13,0.686,-26.2,0.841,sahte,10,Açma o dışarıdaki.
+z_06,2.215,1.0,362,3,0.644,-23.0,0.478,elif,0,Baba ellerimi hissetmiyorum.
+z_07,3.877,1.0,121,3,0.614,-20.1,0.737,yusuf,0,33 yıl önce de buradaydım. Elim yine sürgüde.
+q1_s,1.317,1.0,165,22,0.596,-20.0,0.442,yusuf,20,Köpeğimizin adı ne?
+q1_i,3.153,1.0,251,4,0.757,-20.0,0.608,sahte,2,Ne önemi var baba?  Köpek işte.
+q1_d,2.68,1.0,290,3,0.751,-23.0,0.56,elif,1,"Karabaş Baba, burada, yanımda."
+q2_s,1.592,1.0,140,6,0.624,-20.0,0.379,yusuf,3,Ninen sana ne derdi?
+q2_i,1.622,1.0,299,4,0.716,-20.0,0.596,sahte,1,Güzel kızım derdi.
+q2_d,1.387,1.0,250,3,0.737,-23.0,0.364,elif,2,Karagözüm derdi.
+q3_s,1.297,1.0,111,3,0.649,-20.2,0.703,yusuf,1,Dışarıda ne görüyorsun?
+q3_i,2.011,1.0,283,4,0.794,-20.0,0.575,sahte,1,Dışarıda kimse yok baba.
+q3_d,2.525,1.0,247,3,0.733,-23.0,0.573,elif,0,Hiçbir şey. Çok karanlık baba.
+q4_s,0.988,1.0,133,7,0.468,-20.0,0.397,yusuf,2,Anne'nin adı ne?
+q4_i,1.013,1.0,282,5,0.42,-20.0,0.369,sahte,2,Meryem
+q4_d,0.624,1.0,390,5,0.373,-23.0,0.31,elif,3,Meryem.
+q5_s,1.188,1.0,131,3,0.532,-20.1,0.593,yusuf,0,Beni seviyor musun?
+q5_i,1.362,1.0,349,4,0.695,-19.9,0.542,sahte,2,Seviyorum baba.
+q5_d,2.28,1.0,287,3,0.759,-20.0,0.526,elif,0,Seviyorum baba. Aç ne olur.
+u_01,0.983,1.0,337,5,0.455,-20.0,0.651,elif,2,Baba.
+u_02,4.146,1.0,120,6,0.471,-20.1,0.725,yusuf,5,Buradayım. Açtım kızım. Bu sefer açtım.
+u_03,2.734,1.0,259,4,0.784,-20.0,0.713,sahte,1,"Baba, kimi aldın içeri?"
+u_04,4.42,0.97,423,3,0.75,-20.0,0.538,elif,1,Ah baba Karabaş yolu biliyor. Onu takip et.
+u_05,1.048,1.0,150,5,0.506,-20.1,0.59,yusuf,0,Sıkı tutun!
+g_01,1.013,1.0,0,11,0.388,-20.0,0.55,yaratik,8,Kimsin?
+g_02,1.327,1.0,143,6,0.549,-20.0,0.531,yaratik,3,Nereden gelirsin?
+g_03,1.467,1.0,110,3,0.591,-20.0,0.803,yaratik,0,Kucağındaki kim?
+g_04,1.362,1.0,119,14,0.464,-20.0,0.875,yaratik,13,Geç!
+g_05,0.893,1.0,0,5,0.691,-20.1,0.652,yaratik,1,Yanlış.
+c_01,1.243,0.957,172,26,0.627,-20.1,0.602,yusuf,10,Yusuf Karacha
+c_02,1.018,1.0,0,5,0.493,-20.1,0.674,yusuf,2,Kara Ağaç'tan
+c_03,0.943,1.0,199,5,0.495,-20.0,0.439,yusuf,2,Karagözüm!
+c_04,0.923,1.0,0,15,0.284,-20.1,0.472,yusuf,12,Yusuf
+c_05,1.682,1.0,184,30,0.463,-20.0,0.307,yusuf,29,Nine min evinden?
+c_06,0.619,1.0,134,5,0.305,-20.1,0.576,yusuf,1,Kızım.
+u_06,1.452,1.0,320,5,0.658,-23.0,0.631,elif,0,"Baba, bitti mi?"
+u_07,2.265,1.0,180,3,0.656,-20.0,0.456,yusuf,1,Bitti kara gözüm. Sabah oldu.
+u_08,2.659,1.0,188,3,0.67,-20.0,0.558,hasan,2,"Yusuf, Karabaş'la ben de eve vardık."
+n_01,0.928,1.0,0,5,0.546,-26.2,0.24,elif,4,Baba.
+n_02,0.679,1.0,284,5,0.358,-19.9,0.4,sahte,2,Gitti.
+n_03,1.682,1.0,242,4,0.622,-20.0,0.535,sahte,3,Eve gidelim baba.
+n_04,1.228,1.0,0,3,0.473,-20.1,0.648,yusuf,2,Karabaşı da alalım.
+n_05,0.953,1.0,406,5,0.493,-20.0,0.356,sahte,1,Kimi?

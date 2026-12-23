@@ -1,0 +1,2073 @@
+{
+ "ahir_bolme": {
+  "yol": "res://modeller/ozel/ahir_bolme.glb",
+  "boyut_m": [
+   2.213,
+   1.861,
+   0.179
+  ],
+  "min_m": [
+   -1.108,
+   -0.004,
+   -0.078
+  ],
+  "ucgen": 4600,
+  "dugumler": [
+   "bolme"
+  ],
+  "malzemeler": [
+   "ahir_bolme_ana"
+  ],
+  "aciklama_tr": "Ahır bölmesi: kalın dikmeler ve tahtalar (2,2 m).",
+  "pivotlar": {
+   "bolme": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 1.95
+ },
+ "anahtar_1": {
+  "yol": "res://modeller/ozel/anahtar_1.glb",
+  "boyut_m": [
+   0.088,
+   0.013,
+   0.038
+  ],
+  "min_m": [
+   -0.046,
+   -0.003,
+   -0.019
+  ],
+  "ucgen": 1832,
+  "dugumler": [
+   "anahtar"
+  ],
+  "malzemeler": [
+   "anahtar_1_ana"
+  ],
+  "aciklama_tr": "Küçük pirinç anahtar (8,5 cm), yatık durur.",
+  "pivotlar": {
+   "anahtar": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.31
+ },
+ "anahtar_2": {
+  "yol": "res://modeller/ozel/anahtar_2.glb",
+  "boyut_m": [
+   0.188,
+   0.026,
+   0.091
+  ],
+  "min_m": [
+   -0.103,
+   -0.005,
+   -0.045
+  ],
+  "ucgen": 3068,
+  "dugumler": [
+   "anahtar"
+  ],
+  "malzemeler": [
+   "anahtar_2_ana"
+  ],
+  "aciklama_tr": "Büyük dövme demir anahtar (17 cm), yatık durur.",
+  "pivotlar": {
+   "anahtar": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.61
+ },
+ "araba": {
+  "yol": "res://modeller/ozel/araba.glb",
+  "boyut_m": [
+   1.95,
+   1.592,
+   4.384
+  ],
+  "min_m": [
+   -0.975,
+   0.0,
+   -2.207
+  ],
+  "ucgen": 118538,
+  "dugumler": [
+   "govde",
+   "arka_koltuk",
+   "direksiyon",
+   "far_sag",
+   "far_sol",
+   "goz_surucu",
+   "ic_mekan",
+   "kapi_sag_on",
+   "kapi_sol_on",
+   "kar_bagaj",
+   "kar_cam_alti",
+   "kar_kaput",
+   "kar_tavan",
+   "koltuk_surucu",
+   "nazarlik",
+   "silecek_sag",
+   "silecek_sol",
+   "tekerlek_arka_sag",
+   "tekerlek_arka_sol",
+   "tekerlek_on_sag",
+   "tekerlek_on_sol"
+  ],
+  "malzemeler": [
+   "araba_ic_ana",
+   "araba_dis_ana",
+   "far",
+   "sinyal",
+   "tavan_isik",
+   "gosterge",
+   "radyo",
+   "ayna",
+   "cam_yan",
+   "nazar_mavi",
+   "nazar_beyaz",
+   "nazar_acik",
+   "nazar_siyah",
+   "stop",
+   "plaka",
+   "cam"
+  ],
+  "aciklama_tr": "1980'ler köşeli aile sedanı (bordo), buzlu camlar, üstü karlı, ayrıntılı iç mekan; sol direksiyon.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "arka_koltuk": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.3,
+     0.54,
+     -0.88
+    ]
+   },
+   "direksiyon": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.37,
+     0.815,
+     0.215
+    ],
+    "donus_eksen_aci": [
+     1.0,
+     0.0,
+     0.0,
+     24.0
+    ]
+   },
+   "far_sag": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.545,
+     0.635,
+     2.07
+    ]
+   },
+   "far_sol": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.545,
+     0.635,
+     2.07
+    ]
+   },
+   "goz_surucu": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.37,
+     1.185,
+     -0.31
+    ]
+   },
+   "ic_mekan": {
+    "ebeveyn": "govde",
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "kapi_sag_on": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.79,
+     0.35,
+     0.715
+    ]
+   },
+   "kapi_sol_on": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.79,
+     0.35,
+     0.715
+    ]
+   },
+   "kar_bagaj": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.961,
+     -1.71
+    ]
+   },
+   "kar_cam_alti": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.934,
+     0.767
+    ]
+   },
+   "kar_kaput": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.913,
+     1.435
+    ]
+   },
+   "kar_tavan": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     1.448,
+     -0.305
+    ]
+   },
+   "koltuk_surucu": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.37,
+     0.53,
+     -0.15
+    ]
+   },
+   "nazarlik": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.02,
+     1.24,
+     0.287
+    ]
+   },
+   "silecek_sag": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.12,
+     0.94,
+     0.8
+    ]
+   },
+   "silecek_sol": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.5,
+     0.94,
+     0.8
+    ]
+   },
+   "tekerlek_arka_sag": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.69,
+     0.29,
+     -1.17
+    ]
+   },
+   "tekerlek_arka_sol": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.69,
+     0.29,
+     -1.17
+    ]
+   },
+   "tekerlek_on_sag": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.69,
+     0.29,
+     1.32
+    ]
+   },
+   "tekerlek_on_sol": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.69,
+     0.29,
+     1.32
+    ]
+   }
+  },
+  "doku_max": 2048,
+  "dosya_mb": 14.91
+ },
+ "bahce_kapisi": {
+  "yol": "res://modeller/ozel/bahce_kapisi.glb",
+  "boyut_m": [
+   4.438,
+   2.248,
+   0.994
+  ],
+  "min_m": [
+   -2.216,
+   -0.01,
+   -0.384
+  ],
+  "ucgen": 39584,
+  "dugumler": [
+   "direkler",
+   "kanat_sag",
+   "kanat_sol"
+  ],
+  "malzemeler": [
+   "bahce_kapisi_ana"
+  ],
+  "aciklama_tr": "Çift kanatlı ahşap bahçe kapısı, taş dikmeler arasında 3 m; karlı. Kanatlar ayrı.",
+  "pivotlar": {
+   "direkler": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "kanat_sag": {
+    "ebeveyn": "direkler",
+    "konum": [
+     1.487,
+     0.0,
+     0.0
+    ]
+   },
+   "kanat_sol": {
+    "ebeveyn": "direkler",
+    "konum": [
+     -1.487,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 3.8
+ },
+ "cay_takimi": {
+  "yol": "res://modeller/ozel/cay_takimi.glb",
+  "boyut_m": [
+   0.444,
+   0.279,
+   0.444
+  ],
+  "min_m": [
+   -0.222,
+   0.0,
+   -0.222
+  ],
+  "ucgen": 9888,
+  "dugumler": [
+   "govde",
+   "bardak_1",
+   "cay_1",
+   "bardak_2",
+   "cay_2"
+  ],
+  "malzemeler": [
+   "cay",
+   "bardak_cam",
+   "cay_takimi_ana"
+  ],
+  "aciklama_tr": "Tepside çaydanlık-demlik ve iki ince belli bardak; biri yarım dolu.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bardak_1": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.11,
+     0.012,
+     0.05
+    ]
+   },
+   "cay_1": {
+    "ebeveyn": "bardak_1",
+    "konum": [
+     0.11,
+     0.012,
+     0.05
+    ]
+   },
+   "bardak_2": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.05,
+     0.012,
+     0.115
+    ]
+   },
+   "cay_2": {
+    "ebeveyn": "bardak_2",
+    "konum": [
+     -0.05,
+     0.012,
+     0.115
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.87
+ },
+ "cit": {
+  "yol": "res://modeller/ozel/cit.glb",
+  "boyut_m": [
+   2.247,
+   1.387,
+   0.5
+  ],
+  "min_m": [
+   -1.135,
+   -0.015,
+   -0.268
+  ],
+  "ucgen": 23308,
+  "dugumler": [
+   "cit"
+  ],
+  "malzemeler": [
+   "cit_ana"
+  ],
+  "aciklama_tr": "2 m ahşap çit parçası; X yönünde 2.0 m aralıkla yan yana dizilir (dikme sol uçta).",
+  "pivotlar": {
+   "cit": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 2.83
+ },
+ "dolap": {
+  "yol": "res://modeller/ozel/dolap.glb",
+  "boyut_m": [
+   1.36,
+   2.385,
+   0.82
+  ],
+  "min_m": [
+   -0.68,
+   0.0,
+   -0.41
+  ],
+  "ucgen": 11936,
+  "dugumler": [
+   "govde",
+   "goz_noktasi",
+   "kapi_sag",
+   "kapi_sol",
+   "saklanma_noktasi"
+  ],
+  "malzemeler": [
+   "dolap_ana"
+  ],
+  "aciklama_tr": "İçine saklanılabilen eski uzun gardırop; iki kapakta gerçek aralıklı panjur yarıkları.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "goz_noktasi": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.27,
+     1.69,
+     0.14
+    ]
+   },
+   "kapi_sag": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.591,
+     0.135,
+     0.37
+    ]
+   },
+   "kapi_sol": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.591,
+     0.135,
+     0.37
+    ]
+   },
+   "saklanma_noktasi": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.132,
+     -0.02
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 2.62
+ },
+ "duvar_saati": {
+  "yol": "res://modeller/ozel/duvar_saati.glb",
+  "boyut_m": [
+   0.43,
+   1.043,
+   0.195
+  ],
+  "min_m": [
+   -0.215,
+   0.002,
+   -0.085
+  ],
+  "ucgen": 8566,
+  "dugumler": [
+   "govde",
+   "akrep",
+   "sarkac",
+   "yelkovan"
+  ],
+  "malzemeler": [
+   "duvar_saati_ana",
+   "kadran",
+   "saat_cam"
+  ],
+  "aciklama_tr": "Sarkaçlı duvar saati, 03:20'de durmuş. Pivot alt ortada; arka yüz -Z yönünde duvara gelir.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "akrep": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.665,
+     0.041
+    ],
+    "donus_eksen_aci": [
+     0.0,
+     0.0,
+     -1.0,
+     100.0
+    ]
+   },
+   "sarkac": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.54,
+     0.012
+    ]
+   },
+   "yelkovan": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.665,
+     0.046
+    ],
+    "donus_eksen_aci": [
+     0.0,
+     0.0,
+     -1.0,
+     120.0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 3.4
+ },
+ "elektrik_diregi": {
+  "yol": "res://modeller/ozel/elektrik_diregi.glb",
+  "boyut_m": [
+   1.503,
+   7.05,
+   1.311
+  ],
+  "min_m": [
+   -0.752,
+   -0.02,
+   -0.677
+  ],
+  "ucgen": 11468,
+  "dugumler": [
+   "direk",
+   "tel_1",
+   "tel_2",
+   "tel_3",
+   "tel_4"
+  ],
+  "malzemeler": [
+   "elektrik_diregi_ana"
+  ],
+  "aciklama_tr": "7 m ahşap elektrik direği, porselen izolatörler; tel_1..4 noktaları kablo bağlantısı.",
+  "pivotlar": {
+   "direk": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "tel_1": {
+    "ebeveyn": "direk",
+    "konum": [
+     -0.66,
+     6.78,
+     0.11
+    ]
+   },
+   "tel_2": {
+    "ebeveyn": "direk",
+    "konum": [
+     -0.33,
+     6.78,
+     0.11
+    ]
+   },
+   "tel_3": {
+    "ebeveyn": "direk",
+    "konum": [
+     0.33,
+     6.78,
+     0.11
+    ]
+   },
+   "tel_4": {
+    "ebeveyn": "direk",
+    "konum": [
+     0.66,
+     6.78,
+     0.11
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 1.15
+ },
+ "fener_direk": {
+  "yol": "res://modeller/ozel/fener_direk.glb",
+  "boyut_m": [
+   0.915,
+   2.148,
+   0.729
+  ],
+  "min_m": [
+   -0.369,
+   -0.015,
+   -0.308
+  ],
+  "ucgen": 10604,
+  "dugumler": [
+   "direk",
+   "fener",
+   "alev",
+   "cam",
+   "isik_noktasi",
+   "ip_halkasi"
+  ],
+  "malzemeler": [
+   "alev",
+   "fener_cam",
+   "fener_direk_ana"
+  ],
+  "aciklama_tr": "Asılı gemici fenerli direk ve ip halkası; fener (fener) pivotu askıda, sallanabilir.",
+  "pivotlar": {
+   "direk": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "fener": {
+    "ebeveyn": "direk",
+    "konum": [
+     0.38,
+     1.81,
+     0.0
+    ]
+   },
+   "alev": {
+    "ebeveyn": "fener",
+    "konum": [
+     0.38,
+     1.507,
+     0.0
+    ]
+   },
+   "cam": {
+    "ebeveyn": "fener",
+    "konum": [
+     0.38,
+     1.565,
+     0.0
+    ]
+   },
+   "isik_noktasi": {
+    "ebeveyn": "fener",
+    "konum": [
+     0.38,
+     1.535,
+     0.0
+    ]
+   },
+   "ip_halkasi": {
+    "ebeveyn": "direk",
+    "konum": [
+     0.0,
+     1.035,
+     0.105
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.92
+ },
+ "gaz_lambasi": {
+  "yol": "res://modeller/ozel/gaz_lambasi.glb",
+  "boyut_m": [
+   0.17,
+   0.425,
+   0.17
+  ],
+  "min_m": [
+   -0.085,
+   0.0,
+   -0.085
+  ],
+  "ucgen": 5812,
+  "dugumler": [
+   "govde",
+   "alev",
+   "cam",
+   "isik_noktasi"
+  ],
+  "malzemeler": [
+   "alev",
+   "lamba_cam",
+   "gaz_lambasi_ana"
+  ],
+  "aciklama_tr": "Pirinç gaz lambası; cam ayrı düğüm, alev (alev) istenirse gizlenir.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "alev": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.201,
+     0.0
+    ]
+   },
+   "cam": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.212,
+     0.0
+    ]
+   },
+   "isik_noktasi": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.228,
+     0.0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.69
+ },
+ "ip": {
+  "yol": "res://modeller/ozel/ip.glb",
+  "boyut_m": [
+   1.004,
+   0.028,
+   0.028
+  ],
+  "min_m": [
+   -0.502,
+   -0.014,
+   -0.014
+  ],
+  "ucgen": 5064,
+  "dugumler": [
+   "ip"
+  ],
+  "malzemeler": [
+   "ip_ana"
+  ],
+  "aciklama_tr": "1 m düz bükümlü halat, X ekseni boyunca, pivot ortada; scale.x ile iki nokta arası gerilir.",
+  "pivotlar": {
+   "ip": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.54
+ },
+ "karyola": {
+  "yol": "res://modeller/ozel/karyola.glb",
+  "boyut_m": [
+   1.178,
+   1.183,
+   2.072
+  ],
+  "min_m": [
+   -0.589,
+   0.001,
+   -1.036
+  ],
+  "ucgen": 65040,
+  "dugumler": [
+   "karyola",
+   "silte_yastik",
+   "yorgan"
+  ],
+  "malzemeler": [
+   "karyola_ana"
+  ],
+  "aciklama_tr": "Demir karyola, şilte, yastık ve yorgan. Altında 0.46 m boşluk; yatak başı -Z yönünde.",
+  "pivotlar": {
+   "karyola": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "silte_yastik": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "yorgan": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 3.77
+ },
+ "karyola_cocuk": {
+  "yol": "res://modeller/ozel/karyola_cocuk.glb",
+  "boyut_m": [
+   0.882,
+   0.983,
+   1.622
+  ],
+  "min_m": [
+   -0.44,
+   0.001,
+   -0.811
+  ],
+  "ucgen": 65924,
+  "dugumler": [
+   "bebek",
+   "karyola",
+   "silte_yastik",
+   "yorgan"
+  ],
+  "malzemeler": [
+   "karyola_cocuk_ana"
+  ],
+  "aciklama_tr": "Demir çocuk karyolası. Özenle yapılmış, üstünde bez bebek. Altında 0.44 m boşluk; yatak başı -Z yönünde.",
+  "pivotlar": {
+   "bebek": {
+    "ebeveyn": null,
+    "konum": [
+     0.14,
+     0.734,
+     0.005
+    ]
+   },
+   "karyola": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "silte_yastik": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "yorgan": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 3.89
+ },
+ "kaset": {
+  "yol": "res://modeller/ozel/kaset.glb",
+  "boyut_m": [
+   0.1,
+   0.013,
+   0.064
+  ],
+  "min_m": [
+   -0.05,
+   0.0,
+   -0.032
+  ],
+  "ucgen": 2534,
+  "dugumler": [
+   "kaset"
+  ],
+  "malzemeler": [
+   "kaset_ana",
+   "etiket"
+  ],
+  "aciklama_tr": "Kompakt kaset; 'etiket' malzemesine el yazısı etiket dokusu atanır (80x24 mm, oran 3,33).",
+  "pivotlar": {
+   "kaset": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 0.73
+ },
+ "kuyu": {
+  "yol": "res://modeller/ozel/kuyu.glb",
+  "boyut_m": [
+   2.305,
+   2.439,
+   2.333
+  ],
+  "min_m": [
+   -1.143,
+   -0.01,
+   -1.151
+  ],
+  "ucgen": 40792,
+  "dugumler": [
+   "govde",
+   "cikrik",
+   "kova",
+   "kuyu_ipi"
+  ],
+  "malzemeler": [
+   "kuyu_ana"
+  ],
+  "aciklama_tr": "Taş kuyu: ahşap çıkrık (cikrik, X ekseninde döner), kova, ip, küçük çatı ve kar.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "cikrik": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     1.45,
+     0.0
+    ]
+   },
+   "kova": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.14,
+     1.29,
+     0.0
+    ]
+   },
+   "kuyu_ipi": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.14,
+     1.45,
+     0.0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 4.06
+ },
+ "mektup": {
+  "yol": "res://modeller/ozel/mektup.glb",
+  "boyut_m": [
+   0.15,
+   0.006,
+   0.19
+  ],
+  "min_m": [
+   -0.075,
+   0.001,
+   -0.095
+  ],
+  "ucgen": 13056,
+  "dugumler": [
+   "mektup"
+  ],
+  "malzemeler": [
+   "mektup_ana"
+  ],
+  "aciklama_tr": "Katlanmış eski mektup (15x19 cm), üstünde okunmayan el yazısı satırları.",
+  "pivotlar": {
+   "mektup": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 1.32
+ },
+ "merdiven_ahsap": {
+  "yol": "res://modeller/ozel/merdiven_ahsap.glb",
+  "boyut_m": [
+   0.533,
+   3.005,
+   0.083
+  ],
+  "min_m": [
+   -0.266,
+   -0.004,
+   -0.041
+  ],
+  "ucgen": 3776,
+  "dugumler": [
+   "merdiven"
+  ],
+  "malzemeler": [
+   "merdiven_ahsap_ana"
+  ],
+  "aciklama_tr": "3 m ahşap el merdiveni (basamak aralığı 28 cm), dik modellenmiş.",
+  "pivotlar": {
+   "merdiven": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.49
+ },
+ "mezar_tasi_1": {
+  "yol": "res://modeller/ozel/mezar_tasi_1.glb",
+  "boyut_m": [
+   0.846,
+   1.137,
+   0.781
+  ],
+  "min_m": [
+   -0.5,
+   -0.012,
+   -0.378
+  ],
+  "ucgen": 33794,
+  "dugumler": [
+   "mezar_tasi_1"
+  ],
+  "malzemeler": [
+   "mezar_tasi_1_ana"
+  ],
+  "aciklama_tr": "Sivri alınlıklı eski mezar taşı, hafif yatık, karlı.",
+  "pivotlar": {
+   "mezar_tasi_1": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 3.66
+ },
+ "mezar_tasi_2": {
+  "yol": "res://modeller/ozel/mezar_tasi_2.glb",
+  "boyut_m": [
+   0.921,
+   1.198,
+   0.816
+  ],
+  "min_m": [
+   -0.493,
+   -0.012,
+   -0.43
+  ],
+  "ucgen": 25174,
+  "dugumler": [
+   "mezar_tasi_2"
+  ],
+  "malzemeler": [
+   "mezar_tasi_2_ana"
+  ],
+  "aciklama_tr": "Kavuklu (sarıklı) eski erkek mezar taşı, karlı.",
+  "pivotlar": {
+   "mezar_tasi_2": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 3.26
+ },
+ "mezar_tasi_3": {
+  "yol": "res://modeller/ozel/mezar_tasi_3.glb",
+  "boyut_m": [
+   0.902,
+   0.776,
+   0.799
+  ],
+  "min_m": [
+   -0.432,
+   -0.012,
+   -0.369
+  ],
+  "ucgen": 22710,
+  "dugumler": [
+   "mezar_tasi_3"
+  ],
+  "malzemeler": [
+   "mezar_tasi_3_ana"
+  ],
+  "aciklama_tr": "Küçük çocuk mezarı: HASAN KARACA 1951-1961.",
+  "pivotlar": {
+   "mezar_tasi_3": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 2.9
+ },
+ "minder": {
+  "yol": "res://modeller/ozel/minder.glb",
+  "boyut_m": [
+   0.709,
+   0.166,
+   0.709
+  ],
+  "min_m": [
+   -0.354,
+   -0.004,
+   -0.354
+  ],
+  "ucgen": 6880,
+  "dugumler": [
+   "minder"
+  ],
+  "malzemeler": [
+   "minder_ana"
+  ],
+  "aciklama_tr": "Kilim kaplı, püsküllü yer minderi.",
+  "pivotlar": {
+   "minder": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 1.5
+ },
+ "oyuncak_at": {
+  "yol": "res://modeller/ozel/oyuncak_at.glb",
+  "boyut_m": [
+   0.261,
+   0.214,
+   0.1
+  ],
+  "min_m": [
+   -0.129,
+   0.0,
+   -0.05
+  ],
+  "ucgen": 4478,
+  "dugumler": [
+   "at"
+  ],
+  "malzemeler": [
+   "oyuncak_at_ana"
+  ],
+  "aciklama_tr": "Tekerlekli küçük ahşap oyuncak at.",
+  "pivotlar": {
+   "at": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.81
+ },
+ "resim_cercevesi": {
+  "yol": "res://modeller/ozel/resim_cercevesi.glb",
+  "boyut_m": [
+   0.26,
+   0.201,
+   0.08
+  ],
+  "min_m": [
+   -0.13,
+   -0.001,
+   -0.068
+  ],
+  "ucgen": 2796,
+  "dugumler": [
+   "cerceve",
+   "ayak",
+   "cam"
+  ],
+  "malzemeler": [
+   "resim_cercevesi_ana",
+   "cerceve_cam",
+   "foto"
+  ],
+  "aciklama_tr": "Masa üstü çerçeve (26x20 cm); 'foto' malzemesi 4:3'e yakın (204x144 mm) fotoğraf alır.",
+  "pivotlar": {
+   "cerceve": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "ayak": {
+    "ebeveyn": "cerceve",
+    "konum": [
+     0.0,
+     0.14,
+     -0.012
+    ]
+   },
+   "cam": {
+    "ebeveyn": "cerceve",
+    "konum": [
+     0.0,
+     0.1,
+     0.005
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 1.44
+ },
+ "saman_balya": {
+  "yol": "res://modeller/ozel/saman_balya.glb",
+  "boyut_m": [
+   1.118,
+   0.463,
+   0.61
+  ],
+  "min_m": [
+   -0.558,
+   -0.022,
+   -0.308
+  ],
+  "ucgen": 26792,
+  "dugumler": [
+   "balya"
+  ],
+  "malzemeler": [
+   "saman_balya_ana"
+  ],
+  "aciklama_tr": "İple bağlı saman balyası (95x46x36 cm).",
+  "pivotlar": {
+   "balya": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 1.72
+ },
+ "saman_yigin": {
+  "yol": "res://modeller/ozel/saman_yigin.glb",
+  "boyut_m": [
+   2.556,
+   1.076,
+   2.296
+  ],
+  "min_m": [
+   -1.345,
+   -0.113,
+   -1.157
+  ],
+  "ucgen": 23856,
+  "dugumler": [
+   "yigin"
+  ],
+  "malzemeler": [
+   "saman_yigin_ana"
+  ],
+  "aciklama_tr": "Saman yığını (yaklaşık 2,4 x 2 x 0,8 m); çarpışma için basit şekil kullan.",
+  "pivotlar": {
+   "yigin": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 3.18
+ },
+ "sandik": {
+  "yol": "res://modeller/ozel/sandik.glb",
+  "boyut_m": [
+   1.206,
+   0.668,
+   0.622
+  ],
+  "min_m": [
+   -0.603,
+   0.0,
+   -0.3
+  ],
+  "ucgen": 30268,
+  "dugumler": [
+   "govde",
+   "ic_yuva",
+   "kapak",
+   "kilit",
+   "hane_1",
+   "hane_2",
+   "hane_3",
+   "hane_4"
+  ],
+  "malzemeler": [
+   "sandik_ana",
+   "hane"
+  ],
+  "aciklama_tr": "Oymalı ceviz çeyiz sandığı; kapak arkadan menteşeli, dört çarklı şifreli kilit.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "ic_yuva": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.26,
+     0.0
+    ]
+   },
+   "kapak": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.584,
+     -0.27
+    ]
+   },
+   "kilit": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.502,
+     0.29
+    ]
+   },
+   "hane_1": {
+    "ebeveyn": "kilit",
+    "konum": [
+     -0.066,
+     0.502,
+     0.296
+    ]
+   },
+   "hane_2": {
+    "ebeveyn": "kilit",
+    "konum": [
+     -0.022,
+     0.502,
+     0.296
+    ]
+   },
+   "hane_3": {
+    "ebeveyn": "kilit",
+    "konum": [
+     0.022,
+     0.502,
+     0.296
+    ]
+   },
+   "hane_4": {
+    "ebeveyn": "kilit",
+    "konum": [
+     0.066,
+     0.502,
+     0.296
+    ]
+   }
+  },
+  "doku_max": 1280,
+  "dosya_mb": 3.37
+ },
+ "sedir": {
+  "yol": "res://modeller/ozel/sedir.glb",
+  "boyut_m": [
+   2.0,
+   0.874,
+   0.859
+  ],
+  "min_m": [
+   -1.0,
+   0.0,
+   -0.414
+  ],
+  "ucgen": 49116,
+  "dugumler": [
+   "ahsap",
+   "dantel",
+   "minderler"
+  ],
+  "malzemeler": [
+   "sedir_ana",
+   "dantel"
+  ],
+  "aciklama_tr": "Uzun ahşap sedir: kilim minder ve yastıklar, yan yuvarlak yastıklar, sarkan dantel örtü.",
+  "pivotlar": {
+   "ahsap": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "dantel": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "minderler": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 6.14
+ },
+ "sigorta": {
+  "yol": "res://modeller/ozel/sigorta.glb",
+  "boyut_m": [
+   0.047,
+   0.068,
+   0.047
+  ],
+  "min_m": [
+   -0.024,
+   0.0,
+   -0.024
+  ],
+  "ucgen": 2196,
+  "dugumler": [
+   "sigorta"
+  ],
+  "malzemeler": [
+   "sigorta_ana"
+  ],
+  "aciklama_tr": "Eski porselen buşonlu sigorta, 6,8 cm.",
+  "pivotlar": {
+   "sigorta": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.52
+ },
+ "sigorta_panosu": {
+  "yol": "res://modeller/ozel/sigorta_panosu.glb",
+  "boyut_m": [
+   0.46,
+   0.621,
+   0.168
+  ],
+  "min_m": [
+   -0.23,
+   0.0,
+   -0.06
+  ],
+  "ucgen": 8672,
+  "dugumler": [
+   "govde",
+   "kapak",
+   "salter",
+   "yuva_1",
+   "yuva_2",
+   "yuva_3"
+  ],
+  "malzemeler": [
+   "sigorta_panosu_ana"
+  ],
+  "aciklama_tr": "Eski sac elektrik panosu: kapak, bıçaklı şalter (salter), üç porselen sigorta yuvası.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "kapak": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.212,
+     0.29,
+     0.08
+    ]
+   },
+   "salter": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.107,
+     0.002
+    ]
+   },
+   "yuva_1": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.11,
+     0.38,
+     0.008
+    ]
+   },
+   "yuva_2": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.38,
+     0.008
+    ]
+   },
+   "yuva_3": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.11,
+     0.38,
+     0.008
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 2.03
+ },
+ "soba": {
+  "yol": "res://modeller/ozel/soba.glb",
+  "boyut_m": [
+   0.697,
+   2.357,
+   0.82
+  ],
+  "min_m": [
+   -0.349,
+   0.0,
+   -0.526
+  ],
+  "ucgen": 24148,
+  "dugumler": [
+   "govde",
+   "boru",
+   "kapak",
+   "kor"
+  ],
+  "malzemeler": [
+   "soba_ana",
+   "kor"
+  ],
+  "aciklama_tr": "Döküm ve emaye odun sobası; kapak soldan menteşeli, içinde köz (kor), ayrı soba borusu.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "boru": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.1,
+     0.72,
+     -0.09
+    ]
+   },
+   "kapak": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.181,
+     0.47,
+     0.224
+    ]
+   },
+   "kor": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.38,
+     0.02
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 3.42
+ },
+ "tasma": {
+  "yol": "res://modeller/ozel/tasma.glb",
+  "boyut_m": [
+   0.237,
+   0.046,
+   0.193
+  ],
+  "min_m": [
+   -0.101,
+   -0.005,
+   -0.085
+  ],
+  "ucgen": 12354,
+  "dugumler": [
+   "kucuk_anahtar",
+   "tasma"
+  ],
+  "malzemeler": [
+   "tasma_ana"
+  ],
+  "aciklama_tr": "Yıpranmış deri köpek tasması, KARABAŞ künyesi ve yanında küçük anahtar (ayrı düğüm).",
+  "pivotlar": {
+   "kucuk_anahtar": {
+    "ebeveyn": null,
+    "konum": [
+     0.097,
+     0.0,
+     0.083
+    ],
+    "donus_eksen_aci": [
+     0.0,
+     -1.0,
+     0.0,
+     62.0
+    ]
+   },
+   "tasma": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 1.08
+ },
+ "telefon": {
+  "yol": "res://modeller/ozel/telefon.glb",
+  "boyut_m": [
+   0.306,
+   0.205,
+   0.232
+  ],
+  "min_m": [
+   -0.174,
+   0.0,
+   -0.116
+  ],
+  "ucgen": 11514,
+  "dugumler": [
+   "govde",
+   "ahize",
+   "cevirme_diski",
+   "kablo",
+   "kadran"
+  ],
+  "malzemeler": [
+   "telefon_ana",
+   "tel_kadran"
+  ],
+  "aciklama_tr": "Eski çevirmeli telefon; ahize ayrı (kaldırılabilir), çevirme diski ayrı.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "ahize": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.158,
+     -0.05
+    ]
+   },
+   "cevirme_diski": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.077,
+     0.049
+    ],
+    "donus_eksen_aci": [
+     1.0,
+     0.0,
+     0.0,
+     32.6
+    ]
+   },
+   "kablo": {
+    "ebeveyn": "govde",
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "kadran": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.077,
+     0.049
+    ],
+    "donus_eksen_aci": [
+     1.0,
+     0.0,
+     0.0,
+     32.6
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 1.19
+ },
+ "teyp": {
+  "yol": "res://modeller/ozel/teyp.glb",
+  "boyut_m": [
+   0.183,
+   0.077,
+   0.336
+  ],
+  "min_m": [
+   -0.093,
+   0.0,
+   -0.191
+  ],
+  "ucgen": 10472,
+  "dugumler": [
+   "govde",
+   "kapak",
+   "kaset_yuva",
+   "makara_1",
+   "makara_2",
+   "tus_cal",
+   "tus_dur",
+   "tus_geri",
+   "tus_ileri",
+   "tus_kayit"
+  ],
+  "malzemeler": [
+   "teyp_ana",
+   "teyp_cam"
+  ],
+  "aciklama_tr": "1980'ler taşınabilir kasetçalar; kapak, piyano tuşlar, makara milleri ve kaset yuvası ayrı.",
+  "pivotlar": {
+   "govde": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   },
+   "kapak": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.06,
+     -0.011
+    ]
+   },
+   "kaset_yuva": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.032,
+     0.03
+    ]
+   },
+   "makara_1": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.021,
+     0.032,
+     0.03
+    ]
+   },
+   "makara_2": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.021,
+     0.032,
+     0.03
+    ]
+   },
+   "tus_cal": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.0,
+     0.071,
+     0.119
+    ]
+   },
+   "tus_dur": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.054,
+     0.071,
+     0.119
+    ]
+   },
+   "tus_geri": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.027,
+     0.071,
+     0.119
+    ]
+   },
+   "tus_ileri": {
+    "ebeveyn": "govde",
+    "konum": [
+     0.027,
+     0.071,
+     0.119
+    ]
+   },
+   "tus_kayit": {
+    "ebeveyn": "govde",
+    "konum": [
+     -0.054,
+     0.071,
+     0.119
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 1.33
+ },
+ "yemlik": {
+  "yol": "res://modeller/ozel/yemlik.glb",
+  "boyut_m": [
+   1.699,
+   0.663,
+   0.576
+  ],
+  "min_m": [
+   -0.829,
+   -0.03,
+   -0.288
+  ],
+  "ucgen": 10692,
+  "dugumler": [
+   "saman",
+   "yemlik"
+  ],
+  "malzemeler": [
+   "yemlik_ana"
+  ],
+  "aciklama_tr": "Ahşap yemlik (1,6 m), içinde saman (ayrı düğüm).",
+  "pivotlar": {
+   "saman": {
+    "ebeveyn": null,
+    "konum": [
+     0.0,
+     0.45,
+     0.0
+    ]
+   },
+   "yemlik": {
+    "ebeveyn": null,
+    "konum": [
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  "doku_max": 1024,
+  "dosya_mb": 2.67
+ },
+ "zincir": {
+  "yol": "res://modeller/ozel/zincir.glb",
+  "boyut_m": [
+   0.09,
+   1.542,
+   0.057
+  ],
+  "min_m": [
+   -0.028,
+   -1.517,
+   -0.028
+  ],
+  "ucgen": 8064,
+  "dugumler": [
+   "zincir"
+  ],
+  "malzemeler": [
+   "zincir_ana"
+  ],
+  "aciklama_tr": "Ucu kancalı asılı zincir (1,5 m); DİKKAT: pivot ÜSTTE (tavan bağlantısı).",
+  "pivotlar": {
+   "zincir": {
+    "ebeveyn": null,
+    "konum": [
+     0.0,
+     0.025,
+     0.0
+    ]
+   }
+  },
+  "doku_max": 512,
+  "dosya_mb": 0.91
+ }
+}
